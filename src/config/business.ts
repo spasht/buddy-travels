@@ -11,8 +11,9 @@ export interface PhoneContact {
 export const BUSINESS_CONFIG = {
   name: 'BUDDY JOURNEY TRAVEL',
   shortName: 'Buddy Journey',
-  tagline: 'Your Journey. Our Expertise.',
-  marketingTagline: 'Explore the World with Your Travel Buddy.',
+  tagline: 'Your Travel Buddy',
+  processSlogan: 'Plan - Book - Travel',
+  marketingTagline: 'Your Travel Buddy • Plan - Book - Travel',
   description:
     'Buddy Journey Travel brings international holiday enquiries, visa & travel authorization assistance, air ticket booking, hotel booking, cruise travel and customized tour packages together under one roof.',
   logo: {

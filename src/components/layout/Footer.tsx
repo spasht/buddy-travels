@@ -21,9 +21,14 @@ export const Footer: React.FC = () => {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-300">
               {BUSINESS_CONFIG.description}
             </p>
-            <p className="mt-4 font-editorial text-base font-semibold text-gold-400">
-              “{BUSINESS_CONFIG.tagline}”
-            </p>
+            <div className="mt-4 space-y-1.5">
+              <p className="font-editorial text-base font-bold text-gold-400">
+                “{BUSINESS_CONFIG.tagline}”
+              </p>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-300">
+                {BUSINESS_CONFIG.processSlogan}
+              </p>
+            </div>
 
             {ACTIVE_SOCIAL_LINKS.length > 0 && (
               <div className="mt-6 flex items-center gap-3">

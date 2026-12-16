@@ -37,6 +37,9 @@ export const TopContactBar: React.FC = () => {
         </div>
 
         <div className="flex items-center gap-4 shrink-0">
+          <span className="hidden lg:inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">
+            {BUSINESS_CONFIG.processSlogan}
+          </span>
           <Link
             to="/visa-services"
             className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 font-semibold text-white transition-colors hover:bg-ocean hover:text-white"

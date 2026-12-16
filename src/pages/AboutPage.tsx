@@ -33,9 +33,9 @@ const AboutPage: React.FC = () => {
               ABOUT BUDDY JOURNEY TRAVEL
             </span>
             <h1 className="mt-3 font-heading text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-              Your Journey.{' '}
+              Your Travel Buddy.{' '}
               <span className="font-editorial font-bold text-gold-400">
-                Our Expertise.
+                Plan - Book - Travel.
               </span>
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-200 sm:text-lg">

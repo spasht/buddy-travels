@@ -34,10 +34,10 @@ export const AboutSection: React.FC<{ isPage?: boolean }> = ({ isPage = false })
               />
               <div className="absolute bottom-5 left-5 right-5 sm:right-auto rounded-xl border border-white/25 bg-navy/85 px-5 py-4 text-white backdrop-blur-sm">
                 <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">
-                  Buddy Journey Travel
+                  Your Travel Buddy
                 </p>
-                <p className="mt-1 font-editorial text-lg font-semibold text-white">
-                  “Your Journey. Our Expertise.”
+                <p className="mt-1 font-editorial text-lg font-bold tracking-wide text-white">
+                  Plan - Book - Travel
                 </p>
               </div>
             </div>

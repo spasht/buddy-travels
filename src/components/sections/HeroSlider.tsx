@@ -137,8 +137,8 @@ export const HeroSlider: React.FC = () => {
             className="inline-flex items-center gap-2.5 rounded-full border border-white/20 bg-navy/55 px-4 py-1.5 backdrop-blur-sm"
           >
             <span className="h-2 w-2 rounded-full bg-sunset" aria-hidden="true" />
-            <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-teal-100 sm:text-xs">
-              YOUR INTERNATIONAL TRAVEL PARTNER
+            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-teal-100 sm:text-xs">
+              YOUR TRAVEL BUDDY <span className="mx-1.5 text-gold-400">•</span> PLAN - BOOK - TRAVEL
             </span>
           </motion.div>
 
