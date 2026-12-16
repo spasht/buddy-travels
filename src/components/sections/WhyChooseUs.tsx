@@ -44,7 +44,7 @@ export const WhyChooseUs: React.FC = () => {
           title={
             <>
               More Than a Trip.{' '}
-              <span className="block font-editorial font-semibold italic text-gold-400 sm:inline">
+              <span className="block font-editorial font-bold text-gold-400 sm:inline">
                 A Better Travel Experience.
               </span>
             </>

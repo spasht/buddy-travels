@@ -73,7 +73,7 @@ export const DestinationSection: React.FC = () => {
             title={
               <>
                 Extraordinary Destinations.
-                <span className="block font-editorial font-semibold italic text-ocean">
+                <span className="block font-editorial font-bold text-ocean">
                   Unforgettable Journeys.
                 </span>
               </>

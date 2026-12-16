@@ -47,7 +47,7 @@ export const CruiseSection: React.FC = () => {
 
               <h2 className="mt-5 font-heading text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl lg:leading-[1.1]">
                 {CRUISE_FEATURE.headingLine1}
-                <span className="block font-editorial font-semibold italic text-gold-400">
+                <span className="block font-editorial font-bold text-gold-400">
                   {CRUISE_FEATURE.headingLine2}
                 </span>
               </h2>

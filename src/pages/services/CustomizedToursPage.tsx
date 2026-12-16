@@ -45,7 +45,7 @@ const CustomizedToursPage: React.FC = () => {
             </span>
             <h1 className="mt-3 font-heading text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
               Your Dream Holiday,{' '}
-              <span className="font-editorial font-semibold italic text-gold-400">
+              <span className="font-editorial font-bold text-gold-400">
                 Your Way
               </span>
             </h1>

@@ -149,7 +149,7 @@ export const HeroSlider: React.FC = () => {
             className="mt-6 font-heading text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.08]"
           >
             Your Next Adventure
-            <span className="mt-1 block font-editorial font-semibold italic text-gold-400">
+            <span className="mt-1 block font-editorial font-bold text-gold-400">
               Starts Here.
             </span>
           </motion.h1>

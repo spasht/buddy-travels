@@ -58,7 +58,7 @@ const CruisesPage: React.FC = () => {
 
             <h1 className="mt-5 font-heading text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
               {CRUISE_FEATURE.headingLine1}{' '}
-              <span className="font-editorial font-semibold italic text-gold-400">
+              <span className="font-editorial font-bold text-gold-400">
                 {CRUISE_FEATURE.headingLine2}
               </span>
             </h1>

@@ -45,7 +45,7 @@ export const DestinationGallery: React.FC = () => {
             title={
               <>
                 Visual Inspiration Across{' '}
-                <span className="font-editorial font-semibold italic text-ocean">
+                <span className="font-editorial font-bold text-ocean">
                   Every Horizon
                 </span>
               </>

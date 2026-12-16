@@ -48,7 +48,7 @@ export const VisaServicesSection: React.FC<VisaServicesSectionProps> = ({
             title={
               <>
                 Your Passport to{' '}
-                <span className="font-editorial font-semibold italic text-ocean">
+                <span className="font-editorial font-bold text-ocean">
                   New Possibilities
                 </span>
               </>

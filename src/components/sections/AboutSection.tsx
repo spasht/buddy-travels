@@ -36,7 +36,7 @@ export const AboutSection: React.FC<{ isPage?: boolean }> = ({ isPage = false })
                 <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">
                   Buddy Journey Travel
                 </p>
-                <p className="mt-1 font-editorial text-lg italic text-white">
+                <p className="mt-1 font-editorial text-lg font-semibold text-white">
                   “Your Journey. Our Expertise.”
                 </p>
               </div>
@@ -49,7 +49,7 @@ export const AboutSection: React.FC<{ isPage?: boolean }> = ({ isPage = false })
               title={
                 <>
                   Making the World
-                  <span className="block font-editorial font-semibold italic text-ocean">
+                  <span className="block font-editorial font-bold text-ocean">
                     More Accessible.
                   </span>
                 </>

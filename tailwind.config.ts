@@ -53,9 +53,9 @@ const config: Config = {
         muted: '#64748B',
       },
       fontFamily: {
-        heading: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        heading: ['"Plus Jakarta Sans"', 'Manrope', 'system-ui', 'sans-serif'],
         sans: ['Inter', 'system-ui', 'sans-serif'],
-        editorial: ['"Playfair Display"', 'Georgia', 'serif'],
+        editorial: ['Manrope', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
         soft: '0 10px 35px -10px rgba(7, 28, 53, 0.12)',
