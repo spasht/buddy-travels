@@ -1,5 +1,8 @@
 import lightLogoUrl from '../assets/logos/buddy-journey-light.webp';
 import darkLogoUrl from '../assets/logos/buddy-journey-dark.webp';
+import buddyGroupLogoUrl from '../assets/logos/buddy-group.webp';
+import buddyHolidayLogoUrl from '../assets/logos/buddy-holiday.webp';
+import buddyVisaLogoUrl from '../assets/logos/buddy-visa.webp';
 
 export interface PhoneContact {
   display: string;
@@ -21,6 +24,23 @@ export const BUSINESS_CONFIG = {
     darkSrc: darkLogoUrl,
     alt: 'Buddy Journey Travel - Your Travel Buddy',
   },
+  groupBrands: [
+    {
+      name: 'Buddy Group — Together Towards More',
+      logoSrc: buddyGroupLogoUrl,
+      to: '/about',
+    },
+    {
+      name: 'Buddy Holiday — Your Travel Buddy',
+      logoSrc: buddyHolidayLogoUrl,
+      to: '/holidays',
+    },
+    {
+      name: 'Buddy Visa — Your Visa Partner',
+      logoSrc: buddyVisaLogoUrl,
+      to: '/visa-services',
+    },
+  ],
   phones: {
     primary: {
       display: '+91 9990991474',

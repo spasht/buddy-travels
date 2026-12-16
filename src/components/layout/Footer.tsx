@@ -197,7 +197,39 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-400">
+        {/* Our Group Showcase */}
+        <div className="mt-12 border-t border-white/10 pt-8">
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h3 className="font-heading text-xs font-bold uppercase tracking-[0.18em] text-gold-400">
+                Our Group
+              </h3>
+              <p className="mt-1 text-xs text-slate-300">
+                Together Towards More — Holiday, Visa &amp; Travel Divisions
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3.5 sm:gap-4">
+              {BUSINESS_CONFIG.groupBrands.map((brand) => (
+                <Link
+                  key={brand.name}
+                  to={brand.to}
+                  aria-label={brand.name}
+                  className="inline-flex items-center justify-center rounded-xl bg-white px-4 py-2.5 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
+                >
+                  <img
+                    src={brand.logoSrc}
+                    alt={brand.name}
+                    loading="lazy"
+                    className="h-9 w-auto object-contain sm:h-10"
+                  />
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-8 border-t border-white/10 pt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-400">
           <p>
             © {currentYear} {BUSINESS_CONFIG.name}. All rights reserved.
           </p>
