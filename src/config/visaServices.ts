@@ -333,8 +333,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     filterCategory: 'Electronic Visa Assistance',
     shortDescription:
       'Get assistance exploring Georgia visa and electronic travel authorization criteria.',
-    heroImage: '/images/travel/service-visa.webp',
-    heroAlt: 'Passports and boarding pass representing Georgia visa assistance',
+    heroImage: '/images/travel/georgia.webp',
+    heroAlt: 'Gergeti Trinity Church beneath snow-capped Caucasus peaks in Georgia',
     overview:
       'Planning a trip to Georgia? Connect with Buddy Journey Travel to discuss Georgia visa rules, electronic visa eligibility or valid third-country visa exemptions applicable to your travel profile.',
     authorizationInfo: [
@@ -343,6 +343,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     ],
     enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
     importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/georgia',
+    relatedHolidayName: 'Georgia Holidays',
     faqs: [
       {
         question: 'Why do Georgia visa requirements differ depending on existing visas?',
@@ -367,8 +369,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     filterCategory: 'Electronic Visa Assistance',
     shortDescription:
       'Connect with our team to discuss Armenia electronic visa and tourist entry requirements.',
-    heroImage: '/images/travel/service-visa.webp',
-    heroAlt: 'International passport and boarding documents for Armenia visa assistance',
+    heroImage: '/images/travel/armenia.webp',
+    heroAlt: 'Khor Virap monastery and Mount Ararat representing Armenia visa assistance',
     overview:
       'Heading to Armenia? Buddy Journey Travel assists travellers in discussing Armenia visa categories, electronic visa options and required preparation steps based on nationality.',
     authorizationInfo: [
@@ -377,6 +379,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     ],
     enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
     importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/armenia',
+    relatedHolidayName: 'Armenia Holidays',
     faqs: [
       {
         question: 'Can I enquire about combining Georgia and Armenia travel?',
@@ -435,8 +439,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     filterCategory: 'Visa Assistance',
     shortDescription:
       'Enquire about Kazakhstan visa rules, visa-free eligibility or electronic visa assistance.',
-    heroImage: '/images/travel/service-visa.webp',
-    heroAlt: 'Passport travel preparation for Kazakhstan visa assistance',
+    heroImage: '/images/travel/almaty-kazakhstan.webp',
+    heroAlt: 'Big Almaty Lake and mountains representing Kazakhstan visa assistance',
     overview:
       'Exploring travel to Kazakhstan? Buddy Journey Travel helps clarify whether your passport requires a visa, qualifies for electronic visa channels or falls under current visa-exemption rules.',
     authorizationInfo: [
@@ -445,6 +449,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     ],
     enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
     importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/almaty-kazakhstan',
+    relatedHolidayName: 'Almaty, Kazakhstan Holidays',
     faqs: [
       {
         question: 'Does Kazakhstan require an invitation or specific registration depending on passport?',
@@ -579,8 +585,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     filterCategory: 'Pre-Arrival Assistance',
     shortDescription:
       'Get assistance understanding applicable Maldives pre-arrival travel declaration requirements.',
-    heroImage: '/images/travel/about-travel.webp',
-    heroAlt: 'Tropical island infinity pool overlooking clear ocean for Maldives assistance',
+    heroImage: '/images/travel/maldives.webp',
+    heroAlt: 'Turquoise coral lagoon and villas representing Maldives assistance',
     overview:
       'Preparing for a Maldives island getaway? Get assistance understanding applicable pre-arrival traveller declaration requirements and current arrival guidelines prior to boarding.',
     authorizationInfo: [
@@ -589,6 +595,8 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
     ],
     enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
     importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/maldives',
+    relatedHolidayName: 'Maldives Holidays',
     faqs: [
       {
         question: 'Why does Maldives require pre-arrival assistance rather than a traditional e-visa?',
@@ -605,6 +613,117 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
         'Maldives traveller declaration help',
         'Buddy Journey Travel',
       ],
+    },
+  },
+  {
+    slug: 'azerbaijan',
+    title: 'Azerbaijan Visa Assistance',
+    destinationName: 'Azerbaijan (Baku)',
+    flagCode: 'AZ',
+    routePath: '/visa-services/azerbaijan',
+    serviceCategory: 'Electronic Visa & Travel Assistance',
+    filterCategory: 'Electronic Visa Assistance',
+    shortDescription:
+      'Discuss Azerbaijan electronic visa and entry authorization requirements for trips to Baku.',
+    heroImage: '/images/travel/baku-azerbaijan.webp',
+    heroAlt: 'Flame Towers in Baku representing Azerbaijan visa assistance',
+    overview:
+      'Planning a journey to Baku and Azerbaijan? Connect with Buddy Journey Travel to discuss electronic visa eligibility and current entry guidance applicable to your nationality.',
+    authorizationInfo: [
+      'Azerbaijan offers electronic travel authorization channels for eligible passport holders alongside embassy pathways depending on nationality and travel purpose.',
+      'Reach out with your passport nationality and planned travel dates to confirm current procedures before applying.',
+    ],
+    enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
+    importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/baku-azerbaijan',
+    relatedHolidayName: 'Baku, Azerbaijan Holidays',
+    faqs: [
+      {
+        question: 'Do all nationalities qualify for the same Azerbaijan visa process?',
+        answer:
+          'No. Electronic visa eligibility and diplomatic application rules depend on passport nationality and current Azerbaijani regulations.',
+      },
+    ],
+    seo: {
+      title: 'Azerbaijan & Baku Visa Assistance | Buddy Journey Travel',
+      description:
+        'Enquire with Buddy Journey Travel for Azerbaijan and Baku visa and travel authorization assistance.',
+      keywords: ['Azerbaijan visa assistance', 'Baku visa enquiry', 'Buddy Journey Travel'],
+      ogImage: '/images/travel/baku-azerbaijan.webp',
+    },
+  },
+  {
+    slug: 'uzbekistan',
+    title: 'Uzbekistan Visa Assistance',
+    destinationName: 'Uzbekistan',
+    flagCode: 'UZ',
+    routePath: '/visa-services/uzbekistan',
+    serviceCategory: 'Electronic Visa & Travel Assistance',
+    filterCategory: 'Electronic Visa Assistance',
+    shortDescription:
+      'Connect with our team to check Uzbekistan electronic visa or exemption rules for your passport.',
+    heroImage: '/images/travel/uzbekistan.webp',
+    heroAlt: 'Registan Square in Samarkand representing Uzbekistan visa assistance',
+    overview:
+      'Preparing to visit Tashkent, Samarkand or Bukhara? Connect with Buddy Journey Travel to discuss Uzbekistan electronic visa eligibility, visa exemptions or required entry steps based on nationality.',
+    authorizationInfo: [
+      'Uzbekistan maintains both visa-free regimes for select countries and electronic visa pathways subject to passport nationality and age/travel categories.',
+      'Share your passport nationality and intended dates so our visa desk can walk you through current official steps.',
+    ],
+    enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
+    importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/uzbekistan',
+    relatedHolidayName: 'Uzbekistan Holidays',
+    faqs: [
+      {
+        question: 'Can I enquire about multi-city Central Asia visas like Kazakhstan and Uzbekistan?',
+        answer:
+          'Yes. Mention multi-country travel across Almaty and Uzbekistan in the Additional Requirements field when submitting your enquiry.',
+      },
+    ],
+    seo: {
+      title: 'Uzbekistan Visa Assistance | Buddy Journey Travel',
+      description:
+        'Discuss Uzbekistan electronic visa and travel authorization assistance with Buddy Journey Travel.',
+      keywords: ['Uzbekistan visa assistance', 'Uzbekistan e-visa enquiry', 'Buddy Journey Travel'],
+      ogImage: '/images/travel/uzbekistan.webp',
+    },
+  },
+  {
+    slug: 'mauritius',
+    title: 'Mauritius Pre-Immigration Assistance',
+    destinationName: 'Mauritius',
+    flagCode: 'MU',
+    routePath: '/visa-services/mauritius',
+    serviceCategory: 'Pre-Arrival & Entry Assistance',
+    filterCategory: 'Pre-Arrival Assistance',
+    shortDescription:
+      'Get clarity on Mauritius entry requirements and digital travel declaration steps prior to departure.',
+    heroImage: '/images/travel/mauritius.webp',
+    heroAlt: 'Le Morne coastal lagoon representing Mauritius travel assistance',
+    overview:
+      'Heading to Mauritius? Connect with Buddy Journey Travel to discuss applicable pre-arrival traveller declaration requirements and entry guidelines based on your passport nationality.',
+    authorizationInfo: [
+      'Mauritius entry procedures vary by passport nationality and may involve pre-arrival digital travel declarations alongside standard arrival clearance checks.',
+      'Contact our team before your departure to verify current preparation steps.',
+    ],
+    enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
+    importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/mauritius',
+    relatedHolidayName: 'Mauritius Holidays',
+    faqs: [
+      {
+        question: 'Is Mauritius entry permission guaranteed before arrival?',
+        answer:
+          'No. All final entry clearance and permitted stay conditions are determined by Mauritian immigration authorities upon arrival.',
+      },
+    ],
+    seo: {
+      title: 'Mauritius Pre-Immigration Assistance | Buddy Journey Travel',
+      description:
+        'Connect with Buddy Journey Travel for Mauritius pre-arrival declaration and travel entry guidance.',
+      keywords: ['Mauritius pre-immigration assistance', 'Mauritius entry help', 'Buddy Journey Travel'],
+      ogImage: '/images/travel/mauritius.webp',
     },
   },
 ];

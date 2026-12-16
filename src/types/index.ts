@@ -13,7 +13,11 @@ export type FlagCode =
   | 'CN'
   | 'HK'
   | 'MO'
-  | 'MV';
+  | 'MV'
+  | 'AZ'
+  | 'UZ'
+  | 'MU'
+  | 'IN';
 
 export interface SEOMetadata {
   title: string;
@@ -32,7 +36,16 @@ export interface GalleryImage {
   src: string;
   alt: string;
   title: string;
-  category: 'Dubai' | 'Vietnam' | 'Thailand' | 'Singapore' | 'Malaysia' | 'Cruises';
+  category:
+    | 'Dubai'
+    | 'Vietnam'
+    | 'Thailand'
+    | 'Singapore'
+    | 'Malaysia'
+    | 'Cruises'
+    | 'CIS & Caucasus'
+    | 'Islands'
+    | 'India Domestic';
   aspect?: 'wide' | 'tall' | 'square';
 }
 
@@ -40,6 +53,7 @@ export interface DestinationConfig {
   slug: string;
   name: string;
   countryName: string;
+  region: 'International' | 'Domestic';
   flagCode: FlagCode;
   routePath: string;
   isCruise?: boolean;

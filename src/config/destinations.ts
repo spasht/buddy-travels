@@ -1,10 +1,12 @@
 import type { DestinationConfig, GalleryImage } from '../types';
 
 export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
+  // ================= INTERNATIONAL =================
   {
     slug: 'dubai',
     name: 'Dubai',
     countryName: 'United Arab Emirates',
+    region: 'International',
     flagCode: 'AE',
     routePath: '/holidays/dubai',
     cardDescription:
@@ -116,6 +118,7 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
     slug: 'vietnam',
     name: 'Vietnam',
     countryName: 'Vietnam',
+    region: 'International',
     flagCode: 'VN',
     routePath: '/holidays/vietnam',
     cardDescription:
@@ -221,6 +224,7 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
     slug: 'thailand',
     name: 'Thailand',
     countryName: 'Thailand',
+    region: 'International',
     flagCode: 'TH',
     routePath: '/holidays/thailand',
     cardDescription:
@@ -326,6 +330,7 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
     slug: 'singapore',
     name: 'Singapore',
     countryName: 'Singapore',
+    region: 'International',
     flagCode: 'SG',
     routePath: '/holidays/singapore',
     cardDescription:
@@ -431,6 +436,7 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
     slug: 'malaysia',
     name: 'Malaysia',
     countryName: 'Malaysia',
+    region: 'International',
     flagCode: 'MY',
     routePath: '/holidays/malaysia',
     cardDescription:
@@ -533,9 +539,647 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
     },
   },
   {
+    slug: 'almaty-kazakhstan',
+    name: 'Almaty, Kazakhstan',
+    countryName: 'Kazakhstan',
+    region: 'International',
+    flagCode: 'KZ',
+    routePath: '/holidays/almaty-kazakhstan',
+    cardDescription:
+      'Discover alpine lakes, snow-dusted Tian Shan mountain peaks and leafy cosmopolitan boulevards in Almaty.',
+    heroSubtitle:
+      'Explore Kazakhstan’s scenic mountain capital surrounded by turquoise alpine lakes, canyons and crisp highland air.',
+    heroImage: '/images/travel/almaty-kazakhstan.webp',
+    heroAlt: 'Turquoise Big Almaty Lake framed by snow-capped Tian Shan peaks in Kazakhstan',
+    cardImage: '/images/travel/almaty-kazakhstan.webp',
+    cardAlt: 'Big Almaty Lake and Tian Shan mountain range, Kazakhstan',
+    overview: [
+      'Framed by the dramatic Tian Shan mountains, Almaty offers a striking blend of tree-lined city boulevards, vibrant bazaars, alpine ridges and turquoise mountain lakes.',
+      'Buddy Journey Travel helps travellers discuss customized Almaty and Kazakhstan holiday enquiries along with flights, accommodation options and Kazakhstan visa guidance.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Big Almaty Lake & Tian Shan Peaks',
+        description:
+          'Take in glacial turquoise waters encircled by soaring snow-dusted alpine peaks.',
+      },
+      {
+        title: 'Mountain Resorts & Cableways',
+        description:
+          'Enjoy panoramic mountain ridges, crisp highland scenery and year-round alpine viewpoints.',
+      },
+      {
+        title: 'Almaty Parks & City Cafes',
+        description:
+          'Stroll through leafy avenues, historic cathedrals and lively cultural squares.',
+      },
+      {
+        title: 'Scenic Canyons & Day Excursions',
+        description:
+          'Explore surrounding steppe valleys and dramatic natural rock formations.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/almaty-kazakhstan.webp',
+        alt: 'Big Almaty Lake surrounded by snow-covered mountain ridges in Kazakhstan',
+        caption: 'Big Almaty Lake & Tian Shan Range',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Mountain & Scenic Tours',
+        description:
+          'Focus on alpine lake vistas, mountain viewpoints and outdoor photography stops.',
+      },
+      {
+        title: 'Couple & Friends Getaways',
+        description:
+          'Enjoy cosmopolitan cafes balanced with easy day trips into the mountains.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Comfortable city stays paired with gentle scenic mountain excursions.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Combine Almaty with Central Asian or Caucasus routes tailored to your dates.',
+      },
+    ],
+    relatedVisaSlug: 'kazakhstan',
+    faqs: [
+      {
+        question: 'Can I enquire about both Almaty holiday planning and Kazakhstan visa rules?',
+        answer:
+          'Yes. Buddy Journey Travel assists with flight and stay enquiries for Almaty as well as Kazakhstan visa or entry-exemption checks based on your passport nationality.',
+      },
+    ],
+    seo: {
+      title: 'Almaty, Kazakhstan Holiday Packages & Enquiries | Buddy Journey Travel',
+      description:
+        'Plan Almaty and Kazakhstan holiday enquiries featuring Tian Shan mountain views, Big Almaty Lake and Kazakhstan visa guidance with Buddy Journey Travel.',
+      keywords: [
+        'Almaty Kazakhstan holiday',
+        'Almaty tour enquiry',
+        'Kazakhstan visa assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/almaty-kazakhstan.webp',
+    },
+  },
+  {
+    slug: 'baku-azerbaijan',
+    name: 'Baku, Azerbaijan',
+    countryName: 'Azerbaijan',
+    region: 'International',
+    flagCode: 'AZ',
+    routePath: '/holidays/baku-azerbaijan',
+    cardDescription:
+      'Experience the architectural Flame Towers, walled Old City heritage and Caspian Sea promenade in Baku.',
+    heroSubtitle:
+      'Discover where ancient Silk Road stone alleys meet contemporary Caspian waterfront architecture.',
+    heroImage: '/images/travel/baku-azerbaijan.webp',
+    heroAlt: 'Modern Flame Towers rising above the skyline of Baku, Azerbaijan',
+    cardImage: '/images/travel/baku-azerbaijan.webp',
+    cardAlt: 'Flame Towers in Baku, Azerbaijan',
+    overview: [
+      'Positioned along the Caspian Sea, Baku seamlessly contrasts medieval walled quarters and Silk Road heritage with bold contemporary architecture such as the Flame Towers and seaside boulevards.',
+      'Connect with Buddy Journey Travel to discuss customized Baku and Azerbaijan holiday plans, flight tickets, hotel stays and Azerbaijan visa assistance.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Flame Towers & Baku Skyline',
+        description:
+          'Admire Azerbaijan’s signature modern skyline overlooking the Caspian waterfront.',
+      },
+      {
+        title: 'Icherisheher (Old City)',
+        description:
+          'Wander cobblestone alleyways, historic stonework and artisan courtyard squares.',
+      },
+      {
+        title: 'Caspian Boulevard Waterfront',
+        description:
+          'Relax along scenic seaside walkways, lively fountains and waterfront cultural hubs.',
+      },
+      {
+        title: 'Highland & Cultural Day Trips',
+        description:
+          'Explore mountain villages and geological wonders beyond the capital.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/baku-azerbaijan.webp',
+        alt: 'Flame Towers illuminated against clear blue sky in Baku',
+        caption: 'Flame Towers, Baku Skyline',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'City Exploration',
+        description:
+          'Discover medieval Silk Road streets alongside modern waterfront architecture.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Evening boulevard promenades, panoramic hilltop city views and boutique stays.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Well-paced cultural and scenic enquiries for friends and multi-family groups.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Pair Baku with Caucasus destinations like Georgia or Armenia.',
+      },
+    ],
+    relatedVisaSlug: 'azerbaijan',
+    faqs: [
+      {
+        question: 'Does Buddy Journey Travel assist with Azerbaijan visa enquiries?',
+        answer:
+          'Yes. We assist travellers in discussing Azerbaijan electronic visa or consular requirements applicable to their passport nationality.',
+      },
+    ],
+    seo: {
+      title: 'Baku, Azerbaijan Holiday Packages & Enquiries | Buddy Journey Travel',
+      description:
+        'Explore Baku and Azerbaijan holiday enquiries featuring the Flame Towers, Old City and Caspian waterfront plus visa assistance.',
+      keywords: [
+        'Baku Azerbaijan holiday',
+        'Azerbaijan tour enquiry',
+        'Azerbaijan visa assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/baku-azerbaijan.webp',
+    },
+  },
+  {
+    slug: 'uzbekistan',
+    name: 'Uzbekistan',
+    countryName: 'Uzbekistan',
+    region: 'International',
+    flagCode: 'UZ',
+    routePath: '/holidays/uzbekistan',
+    cardDescription:
+      'Step into Silk Road history across Tashkent, Samarkand’s turquoise Registan and Bukhara.',
+    heroSubtitle:
+      'Explore luminous turquoise domes, ancient Silk Road plazas, bustling bazaars and rich Central Asian hospitality.',
+    heroImage: '/images/travel/uzbekistan.webp',
+    heroAlt: 'Registan Square historic turquoise madrasahs in Samarkand, Uzbekistan',
+    cardImage: '/images/travel/uzbekistan.webp',
+    cardAlt: 'Registan Square in Samarkand, Uzbekistan',
+    overview: [
+      'Uzbekistan is the cultural heart of the ancient Silk Road, celebrated for Samarkand’s monumental turquoise tilework, Tashkent’s leafy boulevards and Bukhara’s timeless architectural squares.',
+      'Buddy Journey Travel helps you plan customized Uzbekistan travel enquiries covering flights, intercity travel coordination, stays and Uzbekistan visa guidance.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Registan Square, Samarkand',
+        description:
+          'Stand amidst grand glazed-tile arches and historic Silk Road madrasahs.',
+      },
+      {
+        title: 'Tashkent Capital City',
+        description:
+          'Experience wide avenues, ornate metro stations, traditional bazaars and modern plazas.',
+      },
+      {
+        title: 'Bukhara Old Town',
+        description:
+          'Explore centuries-old trading domes, tranquil ponds and mud-brick courtyards.',
+      },
+      {
+        title: 'Cultural Cuisine & Craft Bazaars',
+        description:
+          'Discover ceramic workshops, woven textiles and famed Central Asian hospitality.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/uzbekistan.webp',
+        alt: 'Registan Square architectural ensemble in Samarkand under clear sky',
+        caption: 'Registan Square, Samarkand',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Cultural & Heritage Tours',
+        description:
+          'Immerse yourself in iconic Silk Road architecture across Tashkent and Samarkand.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Ideal multi-city cultural discovery enquiries for families and travel clubs.',
+      },
+      {
+        title: 'City Exploration',
+        description:
+          'Explore vibrant markets, historic squares and scenic urban parks.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Tailor city durations and rail or flight connections around your schedule.',
+      },
+    ],
+    relatedVisaSlug: 'uzbekistan',
+    faqs: [
+      {
+        question: 'Can I enquire about Uzbekistan visa requirements with Buddy Journey Travel?',
+        answer:
+          'Yes. Connect with our visa desk to check applicable Uzbekistan electronic visa or entry-exemption rules for your nationality.',
+      },
+    ],
+    seo: {
+      title: 'Uzbekistan Tour Packages & Silk Road Enquiries | Buddy Journey Travel',
+      description:
+        'Plan Uzbekistan holiday enquiries for Tashkent, Samarkand and Bukhara along with Uzbekistan visa assistance at Buddy Journey Travel.',
+      keywords: [
+        'Uzbekistan tour packages',
+        'Samarkand Tashkent holiday',
+        'Uzbekistan visa assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/uzbekistan.webp',
+    },
+  },
+  {
+    slug: 'georgia',
+    name: 'Georgia',
+    countryName: 'Georgia',
+    region: 'International',
+    flagCode: 'GE',
+    routePath: '/holidays/georgia',
+    cardDescription:
+      'Discover dramatic Caucasus peaks, charming Tbilisi Old Town lanes and timeless mountain valleys.',
+    heroSubtitle:
+      'Experience soaring Caucasus mountain vistas, cobblestone Tbilisi balconies and centuries-old mountain hospitality.',
+    heroImage: '/images/travel/georgia.webp',
+    heroAlt: 'Gergeti Trinity Church beneath snow-capped Caucasus peaks in Georgia',
+    cardImage: '/images/travel/georgia.webp',
+    cardAlt: 'Gergeti Trinity Church in Kazbegi, Georgia',
+    overview: [
+      'Nestled between Europe and Asia in the Greater Caucasus mountains, Georgia captivates visitors with Tbilisi’s colourful timber-balconied lanes, alpine valleys like Kazbegi and vibrant culinary traditions.',
+      'Buddy Journey Travel coordinates Georgia holiday enquiries alongside flights, accommodation suggestions and Georgia visa assistance.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Kazbegi & Caucasus Mountains',
+        description:
+          'Take in sweeping alpine backdrops and iconic mountaintop stone architecture.',
+      },
+      {
+        title: 'Tbilisi Old Town & Riverfront',
+        description:
+          'Wander winding cobblestone streets, sulfur bath quarters and panoramic hilltop fortresses.',
+      },
+      {
+        title: 'Scenic Mountain Passes',
+        description:
+          'Drive past emerald valleys, crystal reservoirs and dramatic alpine ridges.',
+      },
+      {
+        title: 'Cultural & Culinary Heritage',
+        description:
+          'Experience warm Georgian hospitality, artisan markets and regional cuisine.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/georgia.webp',
+        alt: 'Gergeti Trinity Church perched high against misty Caucasus peaks in Georgia',
+        caption: 'Kazbegi Caucasus Panorama',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Mountain & Scenic Tours',
+        description:
+          'Pair vibrant city charm in Tbilisi with dramatic Caucasus mountain vistas.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Cosy boutique Old Town stays, scenic cable car views and mountain sunsets.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Enjoy flexible, unhurried scenic travel suited for all age groups.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Combine Georgia with Armenia or Baku for an unforgettable Caucasus journey.',
+      },
+    ],
+    relatedVisaSlug: 'georgia',
+    faqs: [
+      {
+        question: 'Do you assist with Georgia visa and entry enquiries?',
+        answer:
+          'Yes. Visit our Georgia Visa Assistance page or message our team with your passport nationality and residence details to verify applicable entry channels.',
+      },
+    ],
+    seo: {
+      title: 'Georgia Tour Packages & Travel Enquiries | Buddy Journey Travel',
+      description:
+        'Explore Georgia holiday enquiries featuring Tbilisi and the Caucasus mountains along with Georgia visa assistance at Buddy Journey Travel.',
+      keywords: [
+        'Georgia holiday packages',
+        'Tbilisi Kazbegi trip',
+        'Georgia visa assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/georgia.webp',
+    },
+  },
+  {
+    slug: 'armenia',
+    name: 'Armenia',
+    countryName: 'Armenia',
+    region: 'International',
+    flagCode: 'AM',
+    routePath: '/holidays/armenia',
+    cardDescription:
+      'Explore Mount Ararat horizons, historic stone monasteries, Yerevan plazas and alpine lakes.',
+    heroSubtitle:
+      'Discover ancient highland heritage, rose-tuff architecture in Yerevan and sweeping views of snow-capped Mount Ararat.',
+    heroImage: '/images/travel/armenia.webp',
+    heroAlt: 'Historic Khor Virap monastery framed against snow-capped Mount Ararat in Armenia',
+    cardImage: '/images/travel/armenia.webp',
+    cardAlt: 'Khor Virap and Mount Ararat panorama in Armenia',
+    overview: [
+      'Steeped in millennia of highland history, Armenia pairs Yerevan’s welcoming limestone plazas and cafe culture with dramatic basalt gorges, Lake Sevan and panoramic views of Mount Ararat.',
+      'Reach out to Buddy Journey Travel to discuss customized Armenia holiday enquiries, flight routes, stays and Armenia visa assistance.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Mount Ararat Horizons & Khor Virap',
+        description:
+          'Behold monumental snow-capped peaks rising high above historic valley viewpoints.',
+      },
+      {
+        title: 'Yerevan & The Cascade',
+        description:
+          'Enjoy open-air sculpture terraces, pink-tuff stone architecture and bustling evening squares.',
+      },
+      {
+        title: 'Highland Lakes & Gorges',
+        description:
+          'Explore serene alpine lakes, cliffside vistas and historic stone carvings.',
+      },
+      {
+        title: 'Artisan Markets & Local Culture',
+        description:
+          'Discover traditional crafts, open-air markets and welcoming Armenian hospitality.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/armenia.webp',
+        alt: 'Monastery overlooking fertile plains with Mount Ararat in the distance',
+        caption: 'Mount Ararat Horizon, Armenia',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Cultural & Heritage Tours',
+        description:
+          'Discover ancient monuments, scenic mountain plateaus and historic valleys.',
+      },
+      {
+        title: 'City Exploration',
+        description:
+          'Relax in Yerevan’s walkable squares, museums and vibrant street cafes.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Seamless travel planning for friends, families and multi-country Caucasus groups.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Combine Armenia smoothly with neighbouring Georgia.',
+      },
+    ],
+    relatedVisaSlug: 'armenia',
+    faqs: [
+      {
+        question: 'Can I combine Armenia and Georgia in one travel enquiry?',
+        answer:
+          'Yes. Mention multi-country Caucasus preferences in the customized tour form so our team can assist with coordinated travel and visa enquiries.',
+      },
+    ],
+    seo: {
+      title: 'Armenia Holiday Packages & Travel Enquiries | Buddy Journey Travel',
+      description:
+        'Plan Armenia holiday enquiries featuring Yerevan and Mount Ararat vistas alongside Armenia visa assistance at Buddy Journey Travel.',
+      keywords: [
+        'Armenia holiday packages',
+        'Yerevan Armenia trip',
+        'Armenia visa assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/armenia.webp',
+    },
+  },
+  {
+    slug: 'maldives',
+    name: 'Maldives',
+    countryName: 'Maldives',
+    region: 'International',
+    flagCode: 'MV',
+    routePath: '/holidays/maldives',
+    cardDescription:
+      'Escape to crystal-clear coral lagoons, white sandbanks and serene Indian Ocean island retreats.',
+    heroSubtitle:
+      'Unwind beside tranquil turquoise lagoons, vibrant marine reefs and secluded Indian Ocean horizons.',
+    heroImage: '/images/travel/maldives.webp',
+    heroAlt: 'Aerial view of turquoise lagoon and island villas in the Maldives',
+    cardImage: '/images/travel/maldives.webp',
+    cardAlt: 'Turquoise lagoon and island overwater villas in the Maldives',
+    overview: [
+      'Spread across sparkling coral atolls in the Indian Ocean, the Maldives is synonymous with serene lagoons, white-sand shorelines and tranquil island getaways for couples and families alike.',
+      'Buddy Journey Travel helps you explore Maldives stay and flight enquiries tailored to your preferred travel dates, island style and budget, alongside Maldives pre-immigration assistance.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Turquoise Atoll Lagoons',
+        description:
+          'Enjoy calm shallow reefs, sunlit sandbanks and breathtaking aerial ocean hues.',
+      },
+      {
+        title: 'Island Resort & Lagoon Retreats',
+        description:
+          'Discuss island stay categories suited for romantic escapes or family vacations.',
+      },
+      {
+        title: 'Coral Reefs & Ocean Horizons',
+        description:
+          'Experience peaceful marine environments, sunset piers and starry island evenings.',
+      },
+      {
+        title: 'Seamless Island Transfers',
+        description:
+          'Coordinate flight arrivals with island stay timing upon enquiry.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/maldives.webp',
+        alt: 'Overwater villas and winding wooden walkways above turquoise waters in the Maldives',
+        caption: 'Maldives Atoll Lagoon',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Tranquil island retreats crafted for honeymoons, anniversaries and quiet escapes.',
+      },
+      {
+        title: 'Beach Holidays',
+        description:
+          'Pure oceanfront relaxation surrounded by clear coral waters.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Calm shallow lagoons and family-oriented island resort stays.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Tailor stay duration, flights and room preferences around your dates.',
+      },
+    ],
+    relatedVisaSlug: 'maldives',
+    faqs: [
+      {
+        question: 'Do you also assist with Maldives pre-arrival declaration steps?',
+        answer:
+          'Yes. Our Maldives Pre-Immigration Assistance page outlines how our team helps travellers understand applicable pre-arrival traveller declaration requirements.',
+      },
+    ],
+    seo: {
+      title: 'Maldives Holiday Packages & Island Enquiries | Buddy Journey Travel',
+      description:
+        'Explore Maldives beach and lagoon holiday enquiries alongside flight options and pre-immigration guidance at Buddy Journey Travel.',
+      keywords: [
+        'Maldives holiday packages',
+        'Maldives honeymoon enquiry',
+        'Maldives pre-immigration assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/maldives.webp',
+    },
+  },
+  {
+    slug: 'mauritius',
+    name: 'Mauritius',
+    countryName: 'Mauritius',
+    region: 'International',
+    flagCode: 'MU',
+    routePath: '/holidays/mauritius',
+    cardDescription:
+      'Discover emerald volcanic peaks, coral-ringed bays and warm tropical island hospitality in Mauritius.',
+    heroSubtitle:
+      'Experience dramatic volcanic silhouettes like Le Morne, sunlit sandy shores and lush botanical highlands.',
+    heroImage: '/images/travel/mauritius.webp',
+    heroAlt: 'Le Morne Brabant peninsula surrounded by turquoise coral lagoons in Mauritius',
+    cardImage: '/images/travel/mauritius.webp',
+    cardAlt: 'Le Morne peninsula and turquoise sea in Mauritius',
+    overview: [
+      'Ringed by vibrant coral reefs and dramatic volcanic mountain backdrops, Mauritius combines relaxing coastal resorts with scenic inland waterfalls, botanical gardens and multicultural heritage.',
+      'Connect with Buddy Journey Travel to discuss customized Mauritius holiday plans, flight routes, beachfront stay options and pre-arrival requirements.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Le Morne Peninsula & Coral Lagoons',
+        description:
+          'Admire dramatic emerald coastal peaks framed by shallow turquoise lagoons.',
+      },
+      {
+        title: 'Island Coastlines & Bays',
+        description:
+          'Enjoy calm sunlit beaches ideal for relaxing family holidays and couples.',
+      },
+      {
+        title: 'Lush Highlands & Waterfalls',
+        description:
+          'Explore volcanic craters, colourful earth landscapes and scenic forest trails.',
+      },
+      {
+        title: 'Vibrant Markets & Island Culture',
+        description:
+          'Experience warm Mauritian hospitality, harbourfront promenades and diverse cuisine.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/mauritius.webp',
+        alt: 'Aerial view of Le Morne mountain peninsula and turquoise lagoon in Mauritius',
+        caption: 'Le Morne Brabant Coastline, Mauritius',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Sunset beaches and lush mountain-meets-sea scenery for memorable escapes.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Blend beachfront relaxation with gentle nature reserves and scenic day excursions.',
+      },
+      {
+        title: 'Beach Holidays',
+        description:
+          'Explore Mauritius’s renowned northern, eastern and southwestern shorelines.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Coordinate flights, hotel preferences and stay length with our travel desk.',
+      },
+    ],
+    relatedVisaSlug: 'mauritius',
+    faqs: [
+      {
+        question: 'Can Buddy Journey Travel assist with Mauritius flights, stays and entry steps?',
+        answer:
+          'Yes. Share your preferred dates and passport nationality so we can discuss flights, accommodation options and applicable entry or pre-arrival guidance.',
+      },
+    ],
+    seo: {
+      title: 'Mauritius Holiday Packages & Island Enquiries | Buddy Journey Travel',
+      description:
+        'Plan customized Mauritius holiday enquiries featuring coastal lagoons, Le Morne landscapes and flight/hotel support with Buddy Journey Travel.',
+      keywords: [
+        'Mauritius holiday packages',
+        'Mauritius beach enquiry',
+        'Mauritius travel assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/mauritius.webp',
+    },
+  },
+  {
     slug: 'genting-cruise-singapore',
     name: 'Genting Cruise Singapore',
     countryName: 'Singapore Waterfront',
+    region: 'International',
     flagCode: 'SG',
     routePath: '/cruises/genting-cruise-singapore',
     isCruise: true,
@@ -645,7 +1289,647 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
       ogImage: '/images/travel/cruise-ocean.webp',
     },
   },
+
+  // ================= DOMESTIC (INDIA) =================
+  {
+    slug: 'gujarat',
+    name: 'Gujarat',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/gujarat',
+    cardDescription:
+      'Explore the surreal White Rann of Kutch, heritage stepwells, coastal shrines and vibrant Gujarati culture.',
+    heroSubtitle:
+      'Discover endless salt-desert horizons, intricate architectural heritage, wildlife sanctuaries and warm hospitality across Gujarat.',
+    heroImage: '/images/travel/india-gujarat.webp',
+    heroAlt: 'Expansive White Rann of Kutch salt desert horizon in Gujarat, India',
+    cardImage: '/images/travel/india-gujarat.webp',
+    cardAlt: 'Rann of Kutch landscape in Gujarat, India',
+    overview: [
+      'Gujarat offers extraordinary geographic and cultural variety—from the shimmering salt flats of the Rann of Kutch and historic stepwells to serene coastal temples, wildlife reserves and bustling heritage cities.',
+      'Buddy Journey Travel assists families, couples and groups with customized Gujarat holiday enquiries, rail/flight bookings and comfortable stay planning.',
+    ],
+    popularAttractions: [
+      {
+        title: 'White Rann of Kutch',
+        description:
+          'Witness vast moonlit salt desert horizons and colourful Kutchi handicrafts.',
+      },
+      {
+        title: 'Heritage Architecture & Stepwells',
+        description:
+          'Explore ancient carved stonework, historic city quarters and monumental landmarks.',
+      },
+      {
+        title: 'Coastal & Cultural Destinations',
+        description:
+          'Visit revered seaside towns, tranquil islands and vibrant culinary hubs.',
+      },
+      {
+        title: 'Wildlife & Nature Reserves',
+        description:
+          'Discover renowned protected forests and scenic birdlife wetlands.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-gujarat.webp',
+        alt: 'White salt desert plain stretching toward hills in Kutch, Gujarat',
+        caption: 'Rann of Kutch Horizon, Gujarat',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Family Holidays',
+        description:
+          'Comfortable multi-city heritage, cultural and wildlife journeys across Gujarat.',
+      },
+      {
+        title: 'Cultural & Heritage Tours',
+        description:
+          'Celebrate regional crafts, architecture, festivals and cuisine.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Coordinated travel arrangements for extended families and community tours.',
+      },
+      {
+        title: 'Customized Domestic Tours',
+        description:
+          'Tailor routes across Kutch, Saurashtra, Ahmedabad or Kevadia around your schedule.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can Buddy Journey Travel arrange both flights/trains and stays for Gujarat?',
+        answer:
+          'Yes. Share your preferred Gujarat destinations, travel dates and group size so our team can discuss flight, hotel and itinerary options.',
+      },
+    ],
+    seo: {
+      title: 'Gujarat Holiday Packages & Domestic Travel Enquiries | Buddy Journey Travel',
+      description:
+        'Plan customized Gujarat holiday enquiries including the Rann of Kutch, heritage cities and coastal destinations with Buddy Journey Travel.',
+      keywords: [
+        'Gujarat holiday packages',
+        'Rann of Kutch tour enquiry',
+        'Domestic India tours',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-gujarat.webp',
+    },
+  },
+  {
+    slug: 'rajasthan',
+    name: 'Rajasthan',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/rajasthan',
+    cardDescription:
+      'Discover majestic forts, rose-hued palaces, serene Udaipur lakes and golden Thar desert dunes.',
+    heroSubtitle:
+      'Step into India’s royal heritage across Jaipur, Udaipur, Jodhpur and Jaisalmer with thoughtfully planned stays.',
+    heroImage: '/images/travel/india-rajasthan.webp',
+    heroAlt: 'Intricate pink sandstone facade of Hawa Mahal in Jaipur, Rajasthan',
+    cardImage: '/images/travel/india-rajasthan.webp',
+    cardAlt: 'Hawa Mahal palace facade in Jaipur, Rajasthan',
+    overview: [
+      'Rajasthan enchants travellers with its hilltop fortresses, ornate palace facades in Jaipur, lakeside serenity in Udaipur, indigo alleys in Jodhpur and desert horizons in Jaisalmer.',
+      'Buddy Journey Travel prepares tailored Rajasthan travel enquiries covering flights, heritage-style accommodation options and seamless multi-city pacing.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Jaipur Pink City Landmarks',
+        description:
+          'Admire Hawa Mahal, hilltop fortresses, astronomical observatories and vibrant bazaars.',
+      },
+      {
+        title: 'Udaipur Lakes & Palaces',
+        description:
+          'Experience tranquil lakeside views, marble courtyards and sunset hilltop vistas.',
+      },
+      {
+        title: 'Jodhpur & Jaisalmer Desert Heritage',
+        description:
+          'Explore soaring desert ramparts, carved havelis and golden sand dunes.',
+      },
+      {
+        title: 'Folk Music, Crafts & Cuisine',
+        description:
+          'Savour timeless royal hospitality, textiles and traditional Rajasthani evenings.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-rajasthan.webp',
+        alt: 'Hawa Mahal honeycombed pink sandstone exterior in Jaipur, Rajasthan',
+        caption: 'Hawa Mahal, Jaipur',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Family Holidays',
+        description:
+          'Rich storytelling, grand forts and welcoming hospitality suited for all generations.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Lakeside views in Udaipur and atmospheric heritage-inspired stays.',
+      },
+      {
+        title: 'Cultural & Heritage Tours',
+        description:
+          'Discover multi-city royal circuits crafted around your preferred trip length.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Coordinated travel options for family celebrations and milestone trips.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I customize which Rajasthan cities are included in my enquiry?',
+        answer:
+          'Yes. Tell us which cities interest you—such as Jaipur, Udaipur, Jodhpur or Jaisalmer—and your preferred trip duration.',
+      },
+    ],
+    seo: {
+      title: 'Rajasthan Tour Packages & Heritage Enquiries | Buddy Journey Travel',
+      description:
+        'Explore customized Rajasthan holiday enquiries for Jaipur, Udaipur, Jodhpur and Jaisalmer with Buddy Journey Travel.',
+      keywords: [
+        'Rajasthan tour packages',
+        'Jaipur Udaipur holiday enquiry',
+        'Rajasthan family travel',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-rajasthan.webp',
+    },
+  },
+  {
+    slug: 'andaman-nicobar',
+    name: 'Andaman & Nicobar',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/andaman-nicobar',
+    cardDescription:
+      'Unwind on powdery white beaches, vibrant coral reefs and tranquil turquoise island bays.',
+    heroSubtitle:
+      'Experience emerald Bay of Bengal waters, coastal rock arches and laid-back tropical island serenity.',
+    heroImage: '/images/travel/india-andaman.webp',
+    heroAlt: 'Natural coastal rock bridge and lush emerald beach in Andaman Islands, India',
+    cardImage: '/images/travel/india-andaman.webp',
+    cardAlt: 'Turquoise shoreline and coastal arch in Andaman and Nicobar Islands',
+    overview: [
+      'The Andaman & Nicobar Islands offer crystal-clear coral waters, palm-lined white beaches across Havelock (Swaraj Dweep) and Neil Island (Shaheed Dweep), and historic coastal heritage around Port Blair.',
+      'Buddy Journey Travel helps you plan Andaman holiday enquiries with coordinated flight options, island stay suggestions and relaxed scheduling.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Swaraj Dweep (Havelock) & Beaches',
+        description:
+          'Relax along wide white-sand bays framed by lush tropical rainforest.',
+      },
+      {
+        title: 'Shaheed Dweep (Neil Island) Coastline',
+        description:
+          'Explore natural coral formations, calm shallow bays and serene sunset points.',
+      },
+      {
+        title: 'Port Blair Heritage & Harbour',
+        description:
+          'Discover maritime museums, historic coastal landmarks and island viewpoints.',
+      },
+      {
+        title: 'Marine Life & Reef Views',
+        description:
+          'Enjoy crystal-clear shallow reefs and peaceful tropical ocean scenery.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-andaman.webp',
+        alt: 'Coastal stone arch beside emerald turquoise water in the Andaman Islands',
+        caption: 'Andaman Island Coastline',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Beach Holidays',
+        description:
+          'Unwind along some of India’s cleanest tropical beaches and turquoise bays.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Serene island mornings, sunset beaches and peaceful beachfront stays.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Easy-paced island transfers combined with heritage and coastal exploration.',
+      },
+      {
+        title: 'Customized Domestic Tours',
+        description:
+          'Coordinate flights to Port Blair and island stay preferences together.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can Buddy Journey Travel help coordinate flights and island stays for Andaman?',
+        answer:
+          'Yes. Submit your departure city and travel dates to discuss coordinated air tickets and island accommodation options.',
+      },
+    ],
+    seo: {
+      title: 'Andaman & Nicobar Holiday Packages & Enquiries | Buddy Journey Travel',
+      description:
+        'Plan Andaman and Nicobar Islands holiday enquiries featuring Havelock, Neil Island and Port Blair with Buddy Journey Travel.',
+      keywords: [
+        'Andaman Nicobar holiday packages',
+        'Andaman island trip enquiry',
+        'Havelock Neil Island travel',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-andaman.webp',
+    },
+  },
+  {
+    slug: 'himachal-pradesh',
+    name: 'Himachal Pradesh',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/himachal-pradesh',
+    cardDescription:
+      'Breathe crisp cedar mountain air across Shimla, Manali, Dharamshala and dramatic Himalayan valleys.',
+    heroSubtitle:
+      'Discover pine-clad Himalayan ridges, colonial hillside towns, winding river valleys and alpine passes.',
+    heroImage: '/images/travel/india-himachal.webp',
+    heroAlt: 'Mountain ridges and hillside townscape of Shimla in Himachal Pradesh, India',
+    cardImage: '/images/travel/india-himachal.webp',
+    cardAlt: 'Himalayan hillside scenery in Shimla, Himachal Pradesh',
+    overview: [
+      'From the heritage hillside avenues of Shimla and lush cedar slopes of Manali to the peaceful monasteries of Dharamshala and dramatic high-altitude terrain of Spiti, Himachal Pradesh welcomes travellers year-round.',
+      'Buddy Journey Travel helps families, couples and friends discuss Himachal travel enquiries tailored to season, comfort and pace.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Shimla & Pine Ridge Trails',
+        description:
+          'Stroll scenic ridge walkways surrounded by cool deodar forests and mountain panoramas.',
+      },
+      {
+        title: 'Kullu-Manali Valley Views',
+        description:
+          'Admire glacial river valleys, apple orchards and snow-dusted Himalayan peaks.',
+      },
+      {
+        title: 'Dharamshala & McLeod Ganj',
+        description:
+          'Experience tranquil hillside monasteries, tea slopes and Dhauladhar mountain backdrops.',
+      },
+      {
+        title: 'Highland Passes & Scenic Drives',
+        description:
+          'Explore memorable mountain lookouts and picturesque valley roads.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-himachal.webp',
+        alt: 'Panoramic view across hillside rooftops and misty Himalayan ridges in Shimla',
+        caption: 'Shimla Himalayan Ridges',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Family Holidays',
+        description:
+          'Comfortable mountain stays and relaxed hillside sightseeing for all ages.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Misty pine viewpoints, cosy valley retreats and crisp mountain evenings.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Memorable Himalayan road journeys for friends and college or family groups.',
+      },
+      {
+        title: 'Customized Domestic Tours',
+        description:
+          'Choose your preferred Himachal valleys and travel pace directly with our team.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I enquire about seasonal travel options across Himachal Pradesh?',
+        answer:
+          'Yes. Share your intended travel month and preferred valleys so our team can discuss suitable route and stay options.',
+      },
+    ],
+    seo: {
+      title: 'Himachal Pradesh Tour Packages & Enquiries | Buddy Journey Travel',
+      description:
+        'Plan Himachal Pradesh holiday enquiries for Shimla, Manali, Dharamshala and Himalayan valleys with Buddy Journey Travel.',
+      keywords: [
+        'Himachal Pradesh tour packages',
+        'Shimla Manali holiday enquiry',
+        'Dharamshala trip',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-himachal.webp',
+    },
+  },
+  {
+    slug: 'lakshadweep',
+    name: 'Lakshadweep',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/lakshadweep',
+    cardDescription:
+      'Discover unspoiled coral atolls, dazzling turquoise lagoons and tranquil palms in the Arabian Sea.',
+    heroSubtitle:
+      'Unwind beside crystal-clear Indian coral reefs, powdery white shores and serene lagoon waters.',
+    heroImage: '/images/travel/india-lakshadweep.webp',
+    heroAlt: 'White sandy shore, swaying palms and turquoise coral lagoon in Lakshadweep, India',
+    cardImage: '/images/travel/india-lakshadweep.webp',
+    cardAlt: 'Kadmat Island lagoon and palm-lined beach in Lakshadweep',
+    overview: [
+      'A pristine archipelago of coral islands in the Arabian Sea, Lakshadweep captivates travellers seeking quiet turquoise lagoons, untouched beaches and clear marine vistas across islands like Agatti, Bangaram and Kadmat.',
+      'Buddy Journey Travel supports Lakshadweep holiday enquiries by discussing travel planning steps, permit considerations, flight connections and accommodation options.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Agatti & Bangaram Turquoise Lagoons',
+        description:
+          'Relax beside calm reef-sheltered waters glowing in brilliant shades of aqua and sapphire.',
+      },
+      {
+        title: 'Kadmat Island Shorelines',
+        description:
+          'Enjoy quiet palm-fringed white sand beaches far from urban crowds.',
+      },
+      {
+        title: 'Coral Reef & Lagoon Horizons',
+        description:
+          'Admire vibrant shallow marine ecosystems and tranquil ocean sunsets.',
+      },
+      {
+        title: 'Entry Permit & Island Planning Support',
+        description:
+          'Get clarity on standard island travel planning steps when making your enquiry.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-lakshadweep.webp',
+        alt: 'Palm-fringed beachfront along turquoise coral waters in Lakshadweep',
+        caption: 'Lakshadweep Coral Lagoon',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Beach Holidays',
+        description:
+          'Serene coastal horizons ideal for travellers seeking peaceful island waters.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Quiet tropical island shores away from crowded tourist circuits.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Gentle lagoon beaches and coordinated travel planning.',
+      },
+      {
+        title: 'Customized Domestic Tours',
+        description:
+          'Discuss flights, stay availability and required island permit steps on enquiry.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are entry permits or special arrangements required for visiting Lakshadweep?',
+        answer:
+          'Visitors to Lakshadweep require applicable entry permits and confirmed travel arrangements under local guidelines. Contact our team to discuss current steps and lead times.',
+      },
+    ],
+    seo: {
+      title: 'Lakshadweep Holiday Packages & Island Enquiries | Buddy Journey Travel',
+      description:
+        'Explore Lakshadweep island holiday enquiries featuring turquoise coral lagoons, flight options and travel guidance with Buddy Journey Travel.',
+      keywords: [
+        'Lakshadweep holiday packages',
+        'Lakshadweep tour enquiry',
+        'Agatti Kadmat island trip',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-lakshadweep.webp',
+    },
+  },
+  {
+    slug: 'goa',
+    name: 'Goa',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/goa',
+    cardDescription:
+      'Experience golden Arabian Sea sunsets, palm-lined beaches, heritage quarters and coastal charm.',
+    heroSubtitle:
+      'Relax along lively northern shores or tranquil southern coves with colourful heritage architecture and ocean sunsets.',
+    heroImage: '/images/travel/india-goa.webp',
+    heroAlt: 'Golden sunset over ocean waves along a Goa beach, India',
+    cardImage: '/images/travel/india-goa.webp',
+    cardAlt: 'Sunset waves along the Goa coastline in India',
+    overview: [
+      'Goa blends sun-drenched Arabian Sea beaches, centuries-old Portuguese-influenced quarters in Fontainhas, vibrant coastal markets and serene southern beach retreats into India’s favourite coastal escape.',
+      'Whether planning a laid-back family stay in South Goa or an energetic trip with friends in North Goa, Buddy Journey Travel handles flight, resort and customized holiday enquiries.',
+    ],
+    popularAttractions: [
+      {
+        title: 'North & South Goa Beaches',
+        description:
+          'Choose between vibrant sunset beaches or peaceful palm-shaded coastal stretches.',
+      },
+      {
+        title: 'Latin Quarter & Heritage Forts',
+        description:
+          'Explore colourful heritage lanes, coastal hilltop forts and historic churches.',
+      },
+      {
+        title: 'Coastal Waterfront & Dining',
+        description:
+          'Enjoy sunset ocean breezes, river cruises and warm coastal hospitality.',
+      },
+      {
+        title: 'Lush Spice Plantations & Hinterland',
+        description:
+          'Discover verdant inland hills, rivers and seasonal waterfall excursions.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-goa.webp',
+        alt: 'Golden sun dipping over rolling ocean waves on the Goa coast',
+        caption: 'Arabian Sea Sunset, Goa',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Beach Holidays',
+        description:
+          'Tailor your stay between serene South Goa resorts and lively North Goa shores.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Popular coastal getaway enquiries for friends, reunions and celebrations.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Relaxed beachfront stays, heritage sightseeing and gentle coastal leisure.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Golden ocean sunsets and serene coastal boutique retreats.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can you help choose between North Goa and South Goa stays?',
+        answer:
+          'Yes. Share whether you prefer lively beach hubs or quiet beachfront resorts, and our team will discuss suitable options for your dates.',
+      },
+    ],
+    seo: {
+      title: 'Goa Holiday Packages & Beach Stay Enquiries | Buddy Journey Travel',
+      description:
+        'Enquire for Goa flights, beachfront hotels and customized Goa holiday plans with Buddy Journey Travel.',
+      keywords: [
+        'Goa holiday packages',
+        'Goa hotel booking enquiry',
+        'North South Goa trip',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-goa.webp',
+    },
+  },
+  {
+    slug: 'kerala',
+    name: 'Kerala',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/kerala',
+    cardDescription:
+      'Glide across emerald Alleppey backwaters, misty Munnar tea gardens and tranquil coastal shores.',
+    heroSubtitle:
+      'Journey through palm-fringed lagoons, cool Western Ghats tea estates, wildlife sanctuaries and seaside heritage.',
+    heroImage: '/images/travel/india-kerala.webp',
+    heroAlt: 'Traditional wooden houseboat and canoe gliding through palm-lined Kerala backwaters',
+    cardImage: '/images/travel/india-kerala.webp',
+    cardAlt: 'Kerala backwaters houseboat surrounded by lush coconut palms',
+    overview: [
+      'Known as God’s Own Country, Kerala pairs tranquil palm-lined backwaters in Alleppey and Kumarakom with rolling emerald tea hills in Munnar, wildlife reserves in Thekkady and historic Fort Kochi.',
+      'Buddy Journey Travel helps travellers discuss customized Kerala holiday enquiries, air tickets, houseboat or resort stays and family travel itineraries.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Alleppey & Kumarakom Backwaters',
+        description:
+          'Drift calmly along mirror-like canals bordered by swaying coconut groves.',
+      },
+      {
+        title: 'Munnar Tea Estates & Misty Hills',
+        description:
+          'Enjoy cool mountain air amidst undulating emerald tea plantations and valleys.',
+      },
+      {
+        title: 'Fort Kochi & Coastal Heritage',
+        description:
+          'Walk beside Chinese fishing nets, colonial harbour lanes and vibrant art cafes.',
+      },
+      {
+        title: 'Thekkady & Coastal Beaches',
+        description:
+          'Combine lush forest reserves with tranquil cliffs and sandy shores like Kovalam or Varkala.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-kerala.webp',
+        alt: 'Traditional Kerala backwaters houseboat amidst green coconut palms',
+        caption: 'Alleppey Backwaters, Kerala',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Family Holidays',
+        description:
+          'Balanced hills, backwaters and beachfront pacing loved by every generation.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Misty tea-estate retreats and serene backwater evenings.',
+      },
+      {
+        title: 'Nature & Scenic Tours',
+        description:
+          'Experience lush Western Ghats valleys, lagoons and coastal coastlines.',
+      },
+      {
+        title: 'Customized Domestic Tours',
+        description:
+          'Tailor city stops, resort categories and flight schedules around your dates.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I combine Munnar, Thekkady and Alleppey in one Kerala enquiry?',
+        answer:
+          'Yes. Share your preferred duration, departure city and stay preferences so our team can discuss a tailored Kerala travel plan.',
+      },
+    ],
+    seo: {
+      title: 'Kerala Holiday Packages & Backwater Enquiries | Buddy Journey Travel',
+      description:
+        'Plan customized Kerala holiday enquiries across Munnar, Alleppey backwaters, Thekkady and Kochi with Buddy Journey Travel.',
+      keywords: [
+        'Kerala holiday packages',
+        'Kerala backwaters tour',
+        'Munnar Alleppey trip enquiry',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-kerala.webp',
+    },
+  },
 ];
+
+export const INTERNATIONAL_DESTINATIONS = HOLIDAY_DESTINATIONS.filter(
+  (d) => d.region === 'International'
+);
+
+export const DOMESTIC_DESTINATIONS = HOLIDAY_DESTINATIONS.filter(
+  (d) => d.region === 'Domestic'
+);
 
 export const GALLERY_ITEMS: GalleryImage[] = [
   {
@@ -766,6 +2050,118 @@ export const GALLERY_ITEMS: GalleryImage[] = [
     alt: 'Elevated mountain skybridge over lush Malaysian rainforest',
     title: 'Malaysian Tropical Landscapes',
     category: 'Malaysia',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-cis-1',
+    src: '/images/travel/almaty-kazakhstan.webp',
+    alt: 'Turquoise Big Almaty Lake surrounded by snowy mountains in Kazakhstan',
+    title: 'Almaty, Kazakhstan',
+    category: 'CIS & Caucasus',
+    aspect: 'wide',
+  },
+  {
+    id: 'gal-cis-2',
+    src: '/images/travel/baku-azerbaijan.webp',
+    alt: 'Flame Towers skyline in Baku, Azerbaijan',
+    title: 'Baku, Azerbaijan',
+    category: 'CIS & Caucasus',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-cis-3',
+    src: '/images/travel/uzbekistan.webp',
+    alt: 'Registan Square turquoise madrasahs in Samarkand, Uzbekistan',
+    title: 'Samarkand, Uzbekistan',
+    category: 'CIS & Caucasus',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-cis-4',
+    src: '/images/travel/georgia.webp',
+    alt: 'Gergeti Trinity Church in the Caucasus mountains of Georgia',
+    title: 'Kazbegi, Georgia',
+    category: 'CIS & Caucasus',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-cis-5',
+    src: '/images/travel/armenia.webp',
+    alt: 'Khor Virap monastery and snow-capped Mount Ararat in Armenia',
+    title: 'Mount Ararat Horizon, Armenia',
+    category: 'CIS & Caucasus',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-island-1',
+    src: '/images/travel/maldives.webp',
+    alt: 'Overwater villas over turquoise waters in the Maldives',
+    title: 'Maldives Atoll Lagoons',
+    category: 'Islands',
+    aspect: 'wide',
+  },
+  {
+    id: 'gal-island-2',
+    src: '/images/travel/mauritius.webp',
+    alt: 'Le Morne Brabant mountain peninsula and turquoise sea in Mauritius',
+    title: 'Le Morne Coastline, Mauritius',
+    category: 'Islands',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-1',
+    src: '/images/travel/india-rajasthan.webp',
+    alt: 'Hawa Mahal palace facade in Jaipur, Rajasthan',
+    title: 'Jaipur, Rajasthan',
+    category: 'India Domestic',
+    aspect: 'wide',
+  },
+  {
+    id: 'gal-dom-2',
+    src: '/images/travel/india-kerala.webp',
+    alt: 'Wooden houseboat gliding through Kerala backwaters',
+    title: 'Kerala Backwaters',
+    category: 'India Domestic',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-3',
+    src: '/images/travel/india-andaman.webp',
+    alt: 'Turquoise shore and natural rock arch in Andaman Islands',
+    title: 'Andaman & Nicobar Islands',
+    category: 'India Domestic',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-4',
+    src: '/images/travel/india-himachal.webp',
+    alt: 'Himalayan hillside ridges in Shimla, Himachal Pradesh',
+    title: 'Himachal Pradesh',
+    category: 'India Domestic',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-5',
+    src: '/images/travel/india-lakshadweep.webp',
+    alt: 'White-sand Lakshadweep beach bordered by turquoise coral reef lagoon',
+    title: 'Lakshadweep Lagoon',
+    category: 'India Domestic',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-6',
+    src: '/images/travel/india-goa.webp',
+    alt: 'Golden ocean sunset along Goa beach',
+    title: 'Goa Coastline',
+    category: 'India Domestic',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-7',
+    src: '/images/travel/india-gujarat.webp',
+    alt: 'Expansive White Rann of Kutch in Gujarat',
+    title: 'Rann of Kutch, Gujarat',
+    category: 'India Domestic',
     aspect: 'square',
   },
   {

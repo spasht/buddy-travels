@@ -101,7 +101,7 @@ export const VisaServicesSection: React.FC<VisaServicesSectionProps> = ({
               }}
               className="mt-4 rounded-lg bg-ocean px-4 py-2 text-sm font-bold text-white hover:bg-ocean-700"
             >
-              Show All 15 Destinations
+              Show All {VISA_SERVICES.length} Destinations
             </button>
           </div>
         )}

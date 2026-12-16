@@ -118,9 +118,9 @@ export const HOW_IT_WORKS_STEPS = [
 
 export const GENERAL_FAQS: FAQItem[] = [
   {
-    question: 'Which international destinations do you offer?',
+    question: 'Which international and domestic destinations do you offer?',
     answer:
-      'Buddy Journey Travel offers holiday enquiries for Dubai, Vietnam, Thailand, Singapore, Malaysia and cruise travel from Singapore.',
+      'Buddy Journey Travel offers international holiday enquiries for Dubai, Vietnam, Thailand, Singapore, Malaysia, Almaty (Kazakhstan), Baku (Azerbaijan), Uzbekistan, Georgia, Armenia, Maldives, Mauritius and cruise travel from Singapore, alongside domestic Indian destinations including Gujarat, Rajasthan, Andaman & Nicobar, Himachal Pradesh, Lakshadweep, Goa and Kerala.',
   },
   {
     question: 'Can I customize my holiday package?',

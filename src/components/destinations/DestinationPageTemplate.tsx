@@ -38,9 +38,14 @@ export const DestinationPageTemplate: React.FC<DestinationPageTemplateProps> = (
   const relatedVisa = destination.relatedVisaSlug
     ? getVisaServiceBySlug(destination.relatedVisaSlug)
     : undefined;
-  const relatedDestinations = HOLIDAY_DESTINATIONS.filter(
-    (d) => d.slug !== destination.slug
-  ).slice(0, 3);
+  const relatedDestinations = [
+    ...HOLIDAY_DESTINATIONS.filter(
+      (d) => d.slug !== destination.slug && d.region === destination.region
+    ),
+    ...HOLIDAY_DESTINATIONS.filter(
+      (d) => d.slug !== destination.slug && d.region !== destination.region
+    ),
+  ].slice(0, 3);
 
   const galleryModalItems: GalleryImage[] = destination.galleryImages.map((img, i) => ({
     id: `${destination.slug}-gal-${i}`,
@@ -49,6 +54,8 @@ export const DestinationPageTemplate: React.FC<DestinationPageTemplateProps> = (
     title: img.caption,
     category: destination.isCruise
       ? 'Cruises'
+      : destination.region === 'Domestic'
+      ? 'India Domestic'
       : (destination.name as GalleryImage['category']),
   }));
 
@@ -288,7 +295,11 @@ export const DestinationPageTemplate: React.FC<DestinationPageTemplateProps> = (
             </p>
           </div>
 
-          {destination.isCruise ? <CruiseEnquiryForm /> : <CustomizedTourForm />}
+          {destination.isCruise ? (
+            <CruiseEnquiryForm />
+          ) : (
+            <CustomizedTourForm defaultDestination={destination.name} />
+          )}
         </div>
       </section>
 

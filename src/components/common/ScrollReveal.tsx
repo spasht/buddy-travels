@@ -35,9 +35,9 @@ export const ScrollReveal: React.FC<ScrollRevealProps> = ({
       className={className}
       initial={{ opacity: 0, x: offset.x, y: offset.y }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
+      viewport={{ once: true, amount: 0.02 }}
       transition={{
-        duration: 0.55,
+        duration: 0.38,
         delay,
         ease: [0.22, 1, 0.36, 1],
       }}

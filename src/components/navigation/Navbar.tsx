@@ -9,7 +9,7 @@ import {
   Stamp,
   ArrowRight,
 } from 'lucide-react';
-import { HOLIDAY_DESTINATIONS } from '../../config/destinations';
+import { DOMESTIC_DESTINATIONS, INTERNATIONAL_DESTINATIONS } from '../../config/destinations';
 import { BrandLogo } from '../common/BrandLogo';
 import { CountryFlag } from '../common/CountryFlag';
 import { MegaMenu, type DropdownLinkItem } from './MegaMenu';
@@ -58,7 +58,7 @@ export const Navbar: React.FC<NavbarProps> = ({ transparentOnTop = false }) => {
 
   const closeMobile = useCallback(() => setMobileOpen(false), []);
 
-  const holidayDropdownItems: DropdownLinkItem[] = HOLIDAY_DESTINATIONS.filter(
+  const internationalDropdownItems: DropdownLinkItem[] = INTERNATIONAL_DESTINATIONS.filter(
     (d) => !d.isCruise
   ).map((dest) => ({
     label: dest.name,
@@ -66,6 +66,18 @@ export const Navbar: React.FC<NavbarProps> = ({ transparentOnTop = false }) => {
     description: dest.countryName,
     icon: <CountryFlag code={dest.flagCode} className="w-6 h-4" />,
   }));
+
+  const domesticDropdownItems: DropdownLinkItem[] = DOMESTIC_DESTINATIONS.map((dest) => ({
+    label: dest.name,
+    to: dest.routePath,
+    description: 'Domestic India',
+    icon: <CountryFlag code={dest.flagCode} className="w-6 h-4" />,
+  }));
+
+  const holidayDropdownItems: DropdownLinkItem[] = [
+    ...internationalDropdownItems,
+    ...domesticDropdownItems,
+  ];
 
   const serviceDropdownItems: DropdownLinkItem[] = [
     {
@@ -166,7 +178,12 @@ export const Navbar: React.FC<NavbarProps> = ({ transparentOnTop = false }) => {
             </button>
             <MegaMenu
               isOpen={activeDropdown === 'holidays'}
-              items={holidayDropdownItems}
+              primaryHeading="International"
+              items={internationalDropdownItems}
+              secondaryItems={{
+                heading: 'Domestic (India)',
+                items: domesticDropdownItems,
+              }}
               footerLink={{ label: 'Explore All Holidays', to: '/holidays' }}
               onClose={() => setActiveDropdown(null)}
               labelledBy="nav-holidays-btn"

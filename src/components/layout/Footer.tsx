@@ -89,13 +89,28 @@ export const Footer: React.FC = () => {
               Destinations
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
-              {HOLIDAY_DESTINATIONS.map((dest) => (
+              {HOLIDAY_DESTINATIONS.slice(0, 5).map((dest) => (
                 <li key={dest.slug}>
                   <Link to={dest.routePath} className="transition-colors hover:text-white">
-                    {dest.isCruise ? 'Cruise Holidays' : dest.name}
+                    {dest.name}
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link to="/holidays#international" className="transition-colors hover:text-white">
+                  Almaty, Baku &amp; Caucasus
+                </Link>
+              </li>
+              <li>
+                <Link to="/holidays#domestic" className="transition-colors hover:text-white">
+                  Domestic India Holidays
+                </Link>
+              </li>
+              <li>
+                <Link to="/cruises/genting-cruise-singapore" className="transition-colors hover:text-white">
+                  Cruise Holidays
+                </Link>
+              </li>
             </ul>
           </div>
 

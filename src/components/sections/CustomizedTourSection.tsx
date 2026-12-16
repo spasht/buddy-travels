@@ -1,6 +1,5 @@
 import React from 'react';
 import { SectionHeading } from '../common/SectionHeading';
-import { ScrollReveal } from '../common/ScrollReveal';
 import { CustomizedTourForm } from '../forms/CustomizedTourForm';
 
 export const CustomizedTourSection: React.FC = () => {
@@ -18,9 +17,9 @@ export const CustomizedTourSection: React.FC = () => {
           subtitle="Tell us what your ideal holiday looks like, and connect with our team to discuss a customized travel plan."
         />
 
-        <ScrollReveal delay={0.1} className="mt-10">
+        <div className="mt-10">
           <CustomizedTourForm />
-        </ScrollReveal>
+        </div>
       </div>
     </section>
   );

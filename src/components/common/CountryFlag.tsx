@@ -182,6 +182,53 @@ export const CountryFlag: React.FC<CountryFlagProps> = ({
             <circle cx="13.7" cy="9" r="2.7" fill="#007E3A" />
           </>
         );
+      case 'AZ':
+        return (
+          <>
+            <rect width="24" height="6" y="0" fill="#00B5E2" />
+            <rect width="24" height="6" y="6" fill="#EF3340" />
+            <rect width="24" height="6" y="12" fill="#509E2F" />
+            <circle cx="11.6" cy="9" r="2.1" fill="#FFFFFF" />
+            <circle cx="12.2" cy="9" r="1.7" fill="#EF3340" />
+            <circle cx="13.8" cy="9" r="0.85" fill="#FFFFFF" />
+          </>
+        );
+      case 'UZ':
+        return (
+          <>
+            <rect width="24" height="5.6" y="0" fill="#0099B5" />
+            <rect width="24" height="0.6" y="5.6" fill="#CE1126" />
+            <rect width="24" height="5.6" y="6.2" fill="#FFFFFF" />
+            <rect width="24" height="0.6" y="11.8" fill="#CE1126" />
+            <rect width="24" height="5.6" y="12.4" fill="#1EB53A" />
+            <circle cx="4.2" cy="2.8" r="1.6" fill="#FFFFFF" />
+            <circle cx="4.8" cy="2.8" r="1.35" fill="#0099B5" />
+            <circle cx="7.4" cy="2.1" r="0.35" fill="#FFFFFF" />
+            <circle cx="8.8" cy="2.1" r="0.35" fill="#FFFFFF" />
+            <circle cx="7.4" cy="3.5" r="0.35" fill="#FFFFFF" />
+            <circle cx="8.8" cy="3.5" r="0.35" fill="#FFFFFF" />
+            <circle cx="10.2" cy="3.5" r="0.35" fill="#FFFFFF" />
+          </>
+        );
+      case 'MU':
+        return (
+          <>
+            <rect width="24" height="4.5" y="0" fill="#EA2839" />
+            <rect width="24" height="4.5" y="4.5" fill="#1A206D" />
+            <rect width="24" height="4.5" y="9" fill="#FFD500" />
+            <rect width="24" height="4.5" y="13.5" fill="#00A551" />
+          </>
+        );
+      case 'IN':
+        return (
+          <>
+            <rect width="24" height="6" y="0" fill="#FF9933" />
+            <rect width="24" height="6" y="6" fill="#FFFFFF" />
+            <rect width="24" height="6" y="12" fill="#138808" />
+            <circle cx="12" cy="9" r="2.1" fill="none" stroke="#000080" strokeWidth="0.6" />
+            <circle cx="12" cy="9" r="0.45" fill="#000080" />
+          </>
+        );
     }
   };
 

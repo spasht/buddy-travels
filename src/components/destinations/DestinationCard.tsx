@@ -55,12 +55,16 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({ destination })
         <div className="mt-5 flex flex-wrap items-center gap-2.5 border-t border-slate-100 pt-4">
           <Link
             to={destination.routePath}
-            className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-navy px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-ocean sm:text-sm"
+            className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-navy px-3.5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-ocean sm:text-[13px]"
           >
             <span>
-              {destination.isCruise ? 'Explore Cruise Holidays' : `Explore ${destination.name}`}
+              {destination.isCruise
+                ? 'Explore Cruises'
+                : destination.name.length > 13
+                ? 'Explore Destination'
+                : `Explore ${destination.name}`}
             </span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </Link>
 
           <a

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MessageCircle, Calendar, Users, MapPin, CheckCircle2 } from 'lucide-react';
-import { HOLIDAY_DESTINATIONS } from '../../config/destinations';
+import { DOMESTIC_DESTINATIONS, INTERNATIONAL_DESTINATIONS } from '../../config/destinations';
 import { VISA_SERVICES } from '../../config/visaServices';
 import { getTodayInputDate, isDateAfter, isDateOnOrAfterToday } from '../../utils/dateFormatter';
 import {
@@ -210,12 +210,21 @@ export const TravelEnquiryWidget: React.FC = () => {
                   onChange={(e) => setHolDest(e.target.value)}
                   className={inputBaseClass}
                 >
-                  {HOLIDAY_DESTINATIONS.filter((d) => !d.isCruise).map((d) => (
-                    <option key={d.slug} value={d.name}>
-                      {d.name}
-                    </option>
-                  ))}
-                  <option value="Genting Cruise Singapore">Genting Cruise Singapore</option>
+                  <optgroup label="International Destinations">
+                    {INTERNATIONAL_DESTINATIONS.filter((d) => !d.isCruise).map((d) => (
+                      <option key={d.slug} value={d.name}>
+                        {d.name}
+                      </option>
+                    ))}
+                    <option value="Genting Cruise Singapore">Genting Cruise Singapore</option>
+                  </optgroup>
+                  <optgroup label="Domestic (India) Destinations">
+                    {DOMESTIC_DESTINATIONS.map((d) => (
+                      <option key={d.slug} value={d.name}>
+                        {d.name}
+                      </option>
+                    ))}
+                  </optgroup>
                   <option value="Other International Destination">Other Destination</option>
                 </select>
               </div>

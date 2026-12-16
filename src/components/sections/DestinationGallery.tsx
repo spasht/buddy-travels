@@ -12,6 +12,9 @@ const GALLERY_FILTERS = [
   'Thailand',
   'Singapore',
   'Malaysia',
+  'CIS & Caucasus',
+  'Islands',
+  'India Domestic',
   'Cruises',
 ] as const;
 

@@ -16,16 +16,11 @@ import { getTodayInputDate } from '../../utils/dateFormatter';
 import { customizedTourSchema, type CustomizedTourValues } from '../../utils/validation';
 import { formatCustomizedTourMessage, openWhatsAppEnquiry } from '../../utils/whatsapp';
 
-const DESTINATION_OPTIONS = [
-  'Dubai',
-  'Vietnam',
-  'Thailand',
-  'Singapore',
-  'Malaysia',
-  'Cruise Holiday',
-  'Other Destination',
-  'Help Me Choose',
-];
+import { INTERNATIONAL_DESTINATIONS, DOMESTIC_DESTINATIONS } from '../../config/destinations';
+
+interface CustomizedTourFormProps {
+  defaultDestination?: string;
+}
 
 const STEPS = [
   { number: 1, title: 'Destination', icon: MapPin },
@@ -33,7 +28,9 @@ const STEPS = [
   { number: 3, title: 'Review & Contact', icon: UserCheck },
 ];
 
-export const CustomizedTourForm: React.FC = () => {
+export const CustomizedTourForm: React.FC<CustomizedTourFormProps> = ({
+  defaultDestination = 'Dubai',
+}) => {
   const [step, setStep] = useState(1);
   const [submitted, setSubmitted] = useState(false);
   const prefersReducedMotion = useReducedMotion();
@@ -48,7 +45,7 @@ export const CustomizedTourForm: React.FC = () => {
   } = useForm<CustomizedTourValues>({
     resolver: zodResolver(customizedTourSchema),
     defaultValues: {
-      destination: 'Dubai',
+      destination: defaultDestination,
       departureCity: '',
       preferredDate: '',
       flexibleDates: true,
@@ -160,11 +157,25 @@ export const CustomizedTourForm: React.FC = () => {
                     {...register('destination')}
                     className={inputClass}
                   >
-                    {DESTINATION_OPTIONS.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
+                    <optgroup label="International Destinations">
+                      {INTERNATIONAL_DESTINATIONS.filter((d) => !d.isCruise).map((d) => (
+                        <option key={d.slug} value={d.name}>
+                          {d.name}
+                        </option>
+                      ))}
+                      <option value="Cruise Holiday">Cruise Holiday (Singapore)</option>
+                    </optgroup>
+                    <optgroup label="Domestic (India) Destinations">
+                      {DOMESTIC_DESTINATIONS.map((d) => (
+                        <option key={d.slug} value={d.name}>
+                          {d.name}
+                        </option>
+                      ))}
+                    </optgroup>
+                    <optgroup label="Flexible Options">
+                      <option value="Other Destination">Other Destination</option>
+                      <option value="Help Me Choose">Help Me Choose</option>
+                    </optgroup>
                   </select>
                   {errors.destination && (
                     <p className={errorClass}>{errors.destination.message}</p>
