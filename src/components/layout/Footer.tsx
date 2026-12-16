@@ -1,0 +1,199 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { Phone, Mail, ArrowUpRight } from 'lucide-react';
+import { BUSINESS_CONFIG } from '../../config/business';
+import { HOLIDAY_DESTINATIONS } from '../../config/destinations';
+import { ACTIVE_SOCIAL_LINKS } from '../../config/socialLinks';
+import { BrandLogo } from '../common/BrandLogo';
+
+export const Footer: React.FC = () => {
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer className="bg-navy text-slate-300 pb-24 md:pb-8">
+      <div className="mx-auto max-w-7xl px-4 pt-16 pb-10 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
+          {/* Column 1: Brand */}
+          <div className="lg:col-span-3">
+            <Link to="/" aria-label="Buddy Journey Travel Home" className="inline-block">
+              <BrandLogo variant="dark" heightClass="h-11" />
+            </Link>
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-300">
+              {BUSINESS_CONFIG.description}
+            </p>
+            <p className="mt-4 font-editorial text-base italic text-gold-400">
+              “{BUSINESS_CONFIG.tagline}”
+            </p>
+
+            {ACTIVE_SOCIAL_LINKS.length > 0 && (
+              <div className="mt-6 flex items-center gap-3">
+                {ACTIVE_SOCIAL_LINKS.map((social) => (
+                  <a
+                    key={social.platform}
+                    href={social.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.label}
+                    className="inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-medium text-white transition-colors hover:border-ocean hover:bg-ocean"
+                  >
+                    <span>{social.platform}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Column 2: Quick Links */}
+          <div className="lg:col-span-2">
+            <h3 className="font-heading text-xs font-bold uppercase tracking-[0.16em] text-white">
+              Quick Links
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link to="/" className="transition-colors hover:text-white">
+                  Home
+                </Link>
+              </li>
+              <li>
+                <Link to="/about" className="transition-colors hover:text-white">
+                  About Us
+                </Link>
+              </li>
+              <li>
+                <Link to="/holidays" className="transition-colors hover:text-white">
+                  Holiday Packages
+                </Link>
+              </li>
+              <li>
+                <Link to="/visa-services" className="transition-colors hover:text-white">
+                  Visa Services
+                </Link>
+              </li>
+              <li>
+                <Link to="/cruises" className="transition-colors hover:text-white">
+                  Cruises
+                </Link>
+              </li>
+              <li>
+                <Link to="/contact" className="transition-colors hover:text-white">
+                  Contact Us
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 3: Popular Destinations */}
+          <div className="lg:col-span-2">
+            <h3 className="font-heading text-xs font-bold uppercase tracking-[0.16em] text-white">
+              Destinations
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              {HOLIDAY_DESTINATIONS.map((dest) => (
+                <li key={dest.slug}>
+                  <Link to={dest.routePath} className="transition-colors hover:text-white">
+                    {dest.isCruise ? 'Cruise Holidays' : dest.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 4: Travel Services */}
+          <div className="lg:col-span-2">
+            <h3 className="font-heading text-xs font-bold uppercase tracking-[0.16em] text-white">
+              Travel Services
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link to="/flights" className="transition-colors hover:text-white">
+                  Air Ticket Booking
+                </Link>
+              </li>
+              <li>
+                <Link to="/hotels" className="transition-colors hover:text-white">
+                  Hotel Booking
+                </Link>
+              </li>
+              <li>
+                <Link to="/customized-tours" className="transition-colors hover:text-white">
+                  Customized Tours
+                </Link>
+              </li>
+              <li>
+                <Link to="/visa-services" className="transition-colors hover:text-white">
+                  Visa Assistance
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 5: Contact */}
+          <div className="lg:col-span-3">
+            <h3 className="font-heading text-xs font-bold uppercase tracking-[0.16em] text-white">
+              Contact
+            </h3>
+            <ul className="mt-4 space-y-3 text-sm">
+              <li>
+                <a
+                  href={BUSINESS_CONFIG.phones.primary.href}
+                  className="flex items-start gap-2 text-white transition-colors hover:text-sunset-400"
+                >
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-teal-500" aria-hidden="true" />
+                  <span>{BUSINESS_CONFIG.phones.primary.display}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={BUSINESS_CONFIG.phones.secondary.href}
+                  className="flex items-start gap-2 transition-colors hover:text-sunset-400"
+                >
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-teal-500" aria-hidden="true" />
+                  <span>{BUSINESS_CONFIG.phones.secondary.display}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={BUSINESS_CONFIG.emails.generalHref}
+                  className="flex items-center gap-2 text-[13px] transition-colors hover:text-white"
+                >
+                  <Mail className="h-4 w-4 shrink-0 text-ocean-200" aria-hidden="true" />
+                  <span>{BUSINESS_CONFIG.emails.general}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={BUSINESS_CONFIG.emails.visaHref}
+                  className="flex items-center gap-2 text-[13px] transition-colors hover:text-white"
+                >
+                  <Mail className="h-4 w-4 shrink-0 text-gold-400" aria-hidden="true" />
+                  <span>{BUSINESS_CONFIG.emails.visa}</span>
+                </a>
+              </li>
+              {BUSINESS_CONFIG.address && (
+                <li className="text-xs text-slate-400">{BUSINESS_CONFIG.address}</li>
+              )}
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 border-t border-white/10 pt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-400">
+          <p>
+            © {currentYear} {BUSINESS_CONFIG.name}. All rights reserved.
+          </p>
+          <div className="flex flex-wrap items-center gap-5">
+            <Link to="/privacy-policy" className="transition-colors hover:text-white">
+              Privacy Policy
+            </Link>
+            <Link to="/terms-and-conditions" className="transition-colors hover:text-white">
+              Terms and Conditions
+            </Link>
+            <Link to="/disclaimer" className="transition-colors hover:text-white">
+              Disclaimer
+            </Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};

@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #172b4d;
+    background-color: #fafaf8;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0077b6;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+/* Subtle Ken Burns animation for active hero slide */
+@keyframes heroKenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.07);
+  }
+}
+
+.swiper-slide-active .hero-ken-burns {
+  animation: heroKenBurns 7s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .swiper-slide-active .hero-ken-burns {
+    animation: none;
+  }
+}
+
+/* Boarding-pass inspired subtle horizontal perforation divider */
+.boarding-divider {
+  background-image: radial-gradient(circle, rgba(7, 28, 53, 0.14) 1.5px, transparent 1.5px);
+  background-size: 12px 3px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
