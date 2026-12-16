@@ -229,6 +229,13 @@ export const CountryFlag: React.FC<CountryFlagProps> = ({
             <circle cx="12" cy="9" r="0.45" fill="#000080" />
           </>
         );
+      case 'ID':
+        return (
+          <>
+            <rect width="24" height="9" y="0" fill="#CE1126" />
+            <rect width="24" height="9" y="9" fill="#FFFFFF" />
+          </>
+        );
     }
   };
 

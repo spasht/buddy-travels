@@ -17,7 +17,8 @@ export type FlagCode =
   | 'AZ'
   | 'UZ'
   | 'MU'
-  | 'IN';
+  | 'IN'
+  | 'ID';
 
 export interface SEOMetadata {
   title: string;

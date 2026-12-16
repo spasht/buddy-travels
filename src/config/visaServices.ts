@@ -726,6 +726,43 @@ export const VISA_SERVICES: VisaServiceConfig[] = [
       ogImage: '/images/travel/mauritius.webp',
     },
   },
+  {
+    slug: 'indonesia',
+    title: 'Indonesia Visa Assistance',
+    destinationName: 'Indonesia (Bali)',
+    flagCode: 'ID',
+    routePath: '/visa-services/indonesia',
+    serviceCategory: 'Electronic Visa-on-Arrival & Entry Assistance',
+    filterCategory: 'Electronic Visa Assistance',
+    shortDescription:
+      'Discuss Indonesia electronic visa-on-arrival (eVOA) and digital arrival declaration steps for Bali trips.',
+    heroImage: '/images/travel/indonesia.webp',
+    heroAlt: 'Pura Ulun Danu Bratan temple representing Indonesia visa assistance',
+    overview:
+      'Planning a trip to Bali or wider Indonesia? Connect with Buddy Journey Travel to discuss electronic visa-on-arrival (eVOA) availability, entry exemptions and digital arrival card guidance relevant to your nationality.',
+    authorizationInfo: [
+      'Indonesia entry authorizations—including eVOA, visa-free channels or visitor visas—depend on passport nationality, arrival airport and current Indonesian Directorate General of Immigration regulations.',
+      'Reach out with your passport nationality and planned travel dates to confirm current preparation steps.',
+    ],
+    enquiryProcess: DEFAULT_ENQUIRY_PROCESS,
+    importantConsiderations: DEFAULT_CONSIDERATIONS,
+    relatedHolidayPath: '/holidays/indonesia',
+    relatedHolidayName: 'Indonesia Holidays',
+    faqs: [
+      {
+        question: 'Can Buddy Journey Travel clarify Indonesia eVOA and customs arrival declarations?',
+        answer:
+          'Yes. Share your passport nationality and intended arrival airport so our team can discuss applicable eVOA or entry declaration steps under current official rules.',
+      },
+    ],
+    seo: {
+      title: 'Indonesia & Bali Visa Assistance | Buddy Journey Travel',
+      description:
+        'Enquire with Buddy Journey Travel for Indonesia and Bali eVOA and travel authorization assistance.',
+      keywords: ['Indonesia visa assistance', 'Bali eVOA enquiry', 'Buddy Journey Travel'],
+      ogImage: '/images/travel/indonesia.webp',
+    },
+  },
 ];
 
 export function getVisaServiceBySlug(slug: string): VisaServiceConfig | undefined {

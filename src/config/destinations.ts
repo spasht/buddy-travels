@@ -539,6 +539,97 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
     },
   },
   {
+    slug: 'indonesia',
+    name: 'Indonesia',
+    countryName: 'Indonesia',
+    region: 'International',
+    flagCode: 'ID',
+    routePath: '/holidays/indonesia',
+    cardDescription:
+      'Discover Bali’s serene water temples, emerald terraced hills, volcanic vistas and tropical island coasts.',
+    heroSubtitle:
+      'Explore Bali’s cultural heartlands, tranquil highland lakes, scenic coastal cliffs and relaxing island resorts.',
+    heroImage: '/images/travel/indonesia.webp',
+    heroAlt: 'Pura Ulun Danu Bratan water temple on Lake Beratan in Bali, Indonesia',
+    cardImage: '/images/travel/indonesia.webp',
+    cardAlt: 'Pura Ulun Danu Bratan temple on tranquil waters in Bali, Indonesia',
+    overview: [
+      'Spread across breathtaking volcanic islands, Indonesia—especially Bali, Ubud, Nusa Penida and its scenic coastal enclaves—combines lush rice terraces, tranquil lakeside temples, serene beaches and warm hospitality.',
+      'Buddy Journey Travel helps travellers discuss customized Indonesia and Bali holiday enquiries covering flight routes, stay styles and applicable visa assistance.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Bali Temples & Highland Lakes',
+        description:
+          'Visit iconic lakeside shrines like Ulun Danu Bratan surrounded by cool misty hills.',
+      },
+      {
+        title: 'Ubud Terraces & Cultural Villages',
+        description:
+          'Explore lush green rice terraces, artisan markets and peaceful rainforest retreats.',
+      },
+      {
+        title: 'Coastal Cliffs & Island Bays',
+        description:
+          'Enjoy scenic ocean lookouts, golden sunsets and tranquil beach escapes.',
+      },
+      {
+        title: 'Tropical Resort & Villa Stays',
+        description:
+          'Choose from relaxed beachfront hotels or serene hillside hideaways.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/indonesia.webp',
+        alt: 'Traditional tiered Balinese water temple reflecting on Lake Beratan',
+        caption: 'Ulun Danu Bratan, Bali, Indonesia',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Peaceful island villas, scenic sunset cliffs and serene hillside stays.',
+      },
+      {
+        title: 'Beach Holidays',
+        description:
+          'Combine coastal relaxation with coastal island sightseeing.',
+      },
+      {
+        title: 'Family Holidays',
+        description:
+          'Well-paced cultural landmarks, nature parks and beachfront leisure.',
+      },
+      {
+        title: 'Customized International Tours',
+        description:
+          'Tailor stays across Ubud, southern Bali coasts or island extensions.',
+      },
+    ],
+    relatedVisaSlug: 'indonesia',
+    faqs: [
+      {
+        question: 'Does Buddy Journey Travel assist with Indonesia and Bali visa guidance?',
+        answer:
+          'Yes. Connect with our visa desk or visit our Indonesia Visa Assistance page to check current electronic visa-on-arrival and arrival declaration steps for your passport.',
+      },
+    ],
+    seo: {
+      title: 'Indonesia & Bali Holiday Packages & Enquiries | Buddy Journey Travel',
+      description:
+        'Explore customized Indonesia and Bali holiday enquiries along with flight, stay and Indonesia visa assistance at Buddy Journey Travel.',
+      keywords: [
+        'Indonesia holiday packages',
+        'Bali tour enquiry',
+        'Indonesia visa assistance',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/indonesia.webp',
+    },
+  },
+  {
     slug: 'almaty-kazakhstan',
     name: 'Almaty, Kazakhstan',
     countryName: 'Kazakhstan',
@@ -1921,6 +2012,186 @@ export const HOLIDAY_DESTINATIONS: DestinationConfig[] = [
       ogImage: '/images/travel/india-kerala.webp',
     },
   },
+  {
+    slug: 'ooty',
+    name: 'Ooty',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/ooty',
+    cardDescription:
+      'Unwind amidst Nilgiri misty tea estates, serene lakes, eucalyptus hills and botanical gardens in Ooty.',
+    heroSubtitle:
+      'Discover the Queen of Hill Stations across cool Nilgiri mountain valleys, historic viewpoints and tranquil lakes.',
+    heroImage: '/images/travel/india-ooty.webp',
+    heroAlt: 'Tranquil boating waters and eucalyptus-clad Nilgiri slopes at Ooty Lake, India',
+    cardImage: '/images/travel/india-ooty.webp',
+    cardAlt: 'Ooty Lake and lush Nilgiri forest slopes in Tamil Nadu, India',
+    overview: [
+      'Nestled high in Tamil Nadu’s Nilgiri Hills, Ooty welcomes travellers with rolling emerald tea gardens, cool pine and eucalyptus slopes, calm boating lakes and lush botanical parks.',
+      'Buddy Journey Travel assists families, couples and groups with customized Ooty holiday enquiries—including nearby Coonoor stays, flights or rail connections and comfortable transfers.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Ooty Lake & Boating Promenade',
+        description:
+          'Relax beside calm mountain-ringed waters framed by tall eucalyptus groves.',
+      },
+      {
+        title: 'Nilgiri Tea Estates & Lookouts',
+        description:
+          'Stroll through mist-draped tea slopes and panoramic hill viewpoints like Doddabetta.',
+      },
+      {
+        title: 'Botanical & Rose Gardens',
+        description:
+          'Explore colourful terraced flower gardens and heritage woodland walks.',
+      },
+      {
+        title: 'Coonoor Scenic Valley Drives',
+        description:
+          'Combine Ooty with neighbouring peaceful Nilgiri viewpoints and hill stays.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-ooty.webp',
+        alt: 'Boats gliding across Ooty Lake beneath tall green Nilgiri hills',
+        caption: 'Ooty Lake & Nilgiri Hills, Tamil Nadu',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Family Holidays',
+        description:
+          'Gentle hill-station sightseeing, boating and pleasant year-round weather.',
+      },
+      {
+        title: 'Romantic Getaways',
+        description:
+          'Misty tea-garden mornings and serene hillside cottage or resort stays.',
+      },
+      {
+        title: 'Nature & Scenic Tours',
+        description:
+          'Explore Nilgiri forests, waterfalls and lush valley lookouts.',
+      },
+      {
+        title: 'Customized Domestic Tours',
+        description:
+          'Pair Ooty easily with Coimbatore, Mysuru or Bengaluru travel routes.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can Ooty be combined with Coonoor or Mysuru in one enquiry?',
+        answer:
+          'Yes. Mention your preferred circuit, departure city and trip duration in the customized tour form so our team can assist accordingly.',
+      },
+    ],
+    seo: {
+      title: 'Ooty Holiday Packages & Nilgiri Travel Enquiries | Buddy Journey Travel',
+      description:
+        'Explore Ooty holiday enquiries featuring Ooty Lake, Nilgiri tea gardens and Coonoor with Buddy Journey Travel.',
+      keywords: [
+        'Ooty holiday packages',
+        'Ooty tour enquiry',
+        'Nilgiri hills family trip',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-ooty.webp',
+    },
+  },
+  {
+    slug: 'kedarkantha',
+    name: 'Kedarkantha',
+    countryName: 'India • Domestic',
+    region: 'Domestic',
+    flagCode: 'IN',
+    routePath: '/holidays/kedarkantha',
+    cardDescription:
+      'Experience snow-blanketed Himalayan pine trails, alpine clearings and panoramic Uttarakhand mountain views.',
+    heroSubtitle:
+      'Journey to one of Uttarakhand’s beloved Himalayan mountain destinations above Sankri and the Garhwal valleys.',
+    heroImage: '/images/travel/india-kedarkantha.webp',
+    heroAlt: 'Snow-capped Kedarkantha Peak rising above Himalayan pine and rhododendron forests in Uttarakhand',
+    cardImage: '/images/travel/india-kedarkantha.webp',
+    cardAlt: 'Kedarkantha snow peak and alpine forest in Uttarakhand, India',
+    overview: [
+      'Set in Uttarakhand’s Govind Wildlife Sanctuary region above Sankri village, Kedarkantha is renowned for crisp alpine air, dense cedar and oak forests, clear winter snowfields and sweeping 360-degree Himalayan ridge views.',
+      'Connect with Buddy Journey Travel to discuss customized Kedarkantha and Uttarakhand travel enquiries, base-route transport, Dehradun travel connections and group trip planning.',
+    ],
+    popularAttractions: [
+      {
+        title: 'Kedarkantha Summit Ridge Horizon',
+        description:
+          'Admire dramatic snow-covered Garhwal Himalayan peaks stretching across the horizon.',
+      },
+      {
+        title: 'Sankri Mountain Village & Valley',
+        description:
+          'Experience tranquil Garhwali timber architecture and serene pine-clad river valleys.',
+      },
+      {
+        title: 'Juda Ka Talab & Pine Clearings',
+        description:
+          'Take in scenic forest clearings nestled beneath soaring deodar and oak canopies.',
+      },
+      {
+        title: 'Dehradun & Rishikesh Gateway Connections',
+        description:
+          'Coordinate travel arrivals, stays and mountain transfers seamlessly on enquiry.',
+      },
+    ],
+    galleryImages: [
+      {
+        src: '/images/travel/india-kedarkantha.webp',
+        alt: 'Snow-topped Kedarkantha Peak towering over alpine trees in Uttarakhand',
+        caption: 'Kedarkantha Peak, Uttarakhand',
+      },
+    ],
+    experienceCategories: [
+      {
+        title: 'Mountain & Scenic Tours',
+        description:
+          'Explore crisp Himalayan pine forests, snow views and mountain valley vistas.',
+      },
+      {
+        title: 'Group Travel',
+        description:
+          'Ideal Himalayan group travel enquiries for friends and mountain enthusiasts.',
+      },
+      {
+        title: 'Seasonal Winter & Spring Escapes',
+        description:
+          'Discuss seasonal weather windows and travel preparation directly with our team.',
+      },
+      {
+        title: 'Customized Domestic Tours',
+        description:
+          'Combine Uttarakhand valley travel with flights or rail arrivals to Dehradun.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can Buddy Journey Travel coordinate flights, stays and Dehradun–Sankri transfers?',
+        answer:
+          'Yes. Share your preferred dates, group size and travel experience level so our team can discuss suitable Kedarkantha travel arrangements.',
+      },
+    ],
+    seo: {
+      title: 'Kedarkantha Travel Enquiries & Uttarakhand Mountain Trips | Buddy Journey Travel',
+      description:
+        'Plan Kedarkantha and Uttarakhand mountain travel enquiries with flight, stay and transfer support from Buddy Journey Travel.',
+      keywords: [
+        'Kedarkantha trip enquiry',
+        'Kedarkantha Uttarakhand travel',
+        'Himalayan winter holiday',
+        'Buddy Journey Travel',
+      ],
+      ogImage: '/images/travel/india-kedarkantha.webp',
+    },
+  },
 ];
 
 export const INTERNATIONAL_DESTINATIONS = HOLIDAY_DESTINATIONS.filter(
@@ -2109,6 +2380,14 @@ export const GALLERY_ITEMS: GalleryImage[] = [
     aspect: 'square',
   },
   {
+    id: 'gal-island-3',
+    src: '/images/travel/indonesia.webp',
+    alt: 'Pura Ulun Danu Bratan water temple on Lake Beratan in Bali, Indonesia',
+    title: 'Bali Water Temple, Indonesia',
+    category: 'Islands',
+    aspect: 'square',
+  },
+  {
     id: 'gal-dom-1',
     src: '/images/travel/india-rajasthan.webp',
     alt: 'Hawa Mahal palace facade in Jaipur, Rajasthan',
@@ -2161,6 +2440,22 @@ export const GALLERY_ITEMS: GalleryImage[] = [
     src: '/images/travel/india-gujarat.webp',
     alt: 'Expansive White Rann of Kutch in Gujarat',
     title: 'Rann of Kutch, Gujarat',
+    category: 'India Domestic',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-8',
+    src: '/images/travel/india-ooty.webp',
+    alt: 'Boating across calm Ooty Lake surrounded by green Nilgiri hills',
+    title: 'Ooty Lake, Tamil Nadu',
+    category: 'India Domestic',
+    aspect: 'square',
+  },
+  {
+    id: 'gal-dom-9',
+    src: '/images/travel/india-kedarkantha.webp',
+    alt: 'Snow-capped Kedarkantha Peak rising above Himalayan trees in Uttarakhand',
+    title: 'Kedarkantha Peak, Uttarakhand',
     category: 'India Domestic',
     aspect: 'square',
   },
