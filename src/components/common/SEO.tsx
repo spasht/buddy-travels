@@ -1,6 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { BUSINESS_CONFIG } from '../../config/business';
+import { ACTIVE_SOCIAL_LINKS } from '../../config/socialLinks';
 
 export interface BreadcrumbItem {
   name: string;
@@ -40,6 +41,9 @@ export const SEO: React.FC<SEOProps> = ({
     description: BUSINESS_CONFIG.description,
     email: BUSINESS_CONFIG.emails.general,
     telephone: [BUSINESS_CONFIG.phones.primary.display, BUSINESS_CONFIG.phones.secondary.display],
+    ...(ACTIVE_SOCIAL_LINKS.length > 0
+      ? { sameAs: ACTIVE_SOCIAL_LINKS.map((s) => s.url) }
+      : {}),
     ...(baseUrl ? { url: baseUrl } : {}),
   };
 

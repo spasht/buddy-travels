@@ -134,5 +134,6 @@ export interface TestimonialItem {
 export interface SocialLinkItem {
   platform: 'Instagram' | 'Facebook' | 'YouTube' | 'LinkedIn';
   url: string;
+  handle?: string;
   label: string;
 }

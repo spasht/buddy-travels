@@ -12,7 +12,9 @@ import {
   Ship,
   ChevronLeft,
   ChevronRight,
+  Instagram,
 } from 'lucide-react';
+import { INSTAGRAM_LINK } from '../../config/socialLinks';
 import 'swiper/css';
 import 'swiper/css/effect-fade';
 import 'swiper/css/pagination';
@@ -128,7 +130,7 @@ export const HeroSlider: React.FC = () => {
       </div>
 
       {/* Main Content */}
-      <div className="relative z-10 mx-auto flex max-w-7xl flex-col justify-between px-4 pt-12 pb-28 sm:px-6 sm:pt-16 sm:pb-36 lg:px-8 lg:pt-20 lg:pb-40">
+      <div className="relative z-10 mx-auto flex max-w-7xl flex-col justify-between px-4 pt-8 pb-24 sm:px-6 sm:pt-16 sm:pb-36 lg:px-8 lg:pt-20 lg:pb-40">
         <div className="max-w-3xl">
           <motion.div
             initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
@@ -192,7 +194,7 @@ export const HeroSlider: React.FC = () => {
             initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.32 }}
-            className="mt-10 grid grid-cols-2 gap-2.5 sm:flex sm:flex-wrap sm:items-center sm:gap-3"
+            className="mt-7 sm:mt-10 grid grid-cols-2 gap-2.5 sm:flex sm:flex-wrap sm:items-center sm:gap-3"
           >
             {HERO_HIGHLIGHTS.map((item) => {
               const Icon = item.icon;
@@ -211,17 +213,32 @@ export const HeroSlider: React.FC = () => {
         </div>
 
         {/* Slide Controls & Current Destination Caption */}
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/15 pt-4 pr-14 sm:pr-0 sm:mt-10">
-          <div className="flex items-center gap-3">
-            <span className="text-xs font-semibold uppercase tracking-widest text-slate-300">
-              Featured View:
-            </span>
-            <Link
-              to={currentSlide.routePath}
-              className="text-sm font-bold text-gold-400 transition-colors hover:text-white"
-            >
-              {currentSlide.locationLabel}
-            </Link>
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/15 pt-3.5 pr-14 sm:pr-0 sm:mt-10 sm:pt-4">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div className="flex items-center gap-2.5">
+              <span className="text-xs font-semibold uppercase tracking-widest text-slate-300">
+                Featured View:
+              </span>
+              <Link
+                to={currentSlide.routePath}
+                className="text-sm font-bold text-gold-400 transition-colors hover:text-white"
+              >
+                {currentSlide.locationLabel}
+              </Link>
+            </div>
+
+            {INSTAGRAM_LINK && (
+              <a
+                href={INSTAGRAM_LINK.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={INSTAGRAM_LINK.label}
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-navy/70 px-3 py-1 text-xs font-bold text-white backdrop-blur-sm transition-all hover:border-sunset-400 hover:bg-white hover:text-navy"
+              >
+                <Instagram className="h-3.5 w-3.5 text-sunset-400" aria-hidden="true" />
+                <span>{INSTAGRAM_LINK.handle || 'Instagram'}</span>
+              </a>
+            )}
           </div>
 
           <div className="flex items-center gap-2">

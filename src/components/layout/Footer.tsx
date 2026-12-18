@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, Mail, ArrowUpRight } from 'lucide-react';
+import { Phone, Mail, ArrowUpRight, Instagram } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../../config/business';
 import { HOLIDAY_DESTINATIONS } from '../../config/destinations';
-import { ACTIVE_SOCIAL_LINKS } from '../../config/socialLinks';
+import { ACTIVE_SOCIAL_LINKS, INSTAGRAM_LINK } from '../../config/socialLinks';
 import { BrandLogo } from '../common/BrandLogo';
 
 export const Footer: React.FC = () => {
@@ -31,7 +31,7 @@ export const Footer: React.FC = () => {
             </div>
 
             {ACTIVE_SOCIAL_LINKS.length > 0 && (
-              <div className="mt-6 flex items-center gap-3">
+              <div className="mt-5 flex flex-wrap items-center gap-2.5">
                 {ACTIVE_SOCIAL_LINKS.map((social) => (
                   <a
                     key={social.platform}
@@ -39,10 +39,13 @@ export const Footer: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.label}
-                    className="inline-flex items-center gap-1 rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-medium text-white transition-colors hover:border-ocean hover:bg-ocean"
+                    className="group inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-bold text-white transition-colors hover:border-sunset-400 hover:bg-sunset-600"
                   >
-                    <span>{social.platform}</span>
-                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    {social.platform === 'Instagram' && (
+                      <Instagram className="h-3.5 w-3.5 text-gold-400 transition-colors group-hover:text-white" aria-hidden="true" />
+                    )}
+                    <span>{social.handle || social.platform}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5 opacity-80" aria-hidden="true" />
                   </a>
                 ))}
               </div>
@@ -190,6 +193,20 @@ export const Footer: React.FC = () => {
                   <span>{BUSINESS_CONFIG.emails.visa}</span>
                 </a>
               </li>
+              {INSTAGRAM_LINK && (
+                <li>
+                  <a
+                    href={INSTAGRAM_LINK.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={INSTAGRAM_LINK.label}
+                    className="flex items-center gap-2 text-[13px] text-white transition-colors hover:text-sunset-400"
+                  >
+                    <Instagram className="h-4 w-4 shrink-0 text-sunset-400" aria-hidden="true" />
+                    <span>{INSTAGRAM_LINK.handle}</span>
+                  </a>
+                </li>
+              )}
               {BUSINESS_CONFIG.address && (
                 <li className="text-xs text-slate-400">{BUSINESS_CONFIG.address}</li>
               )}

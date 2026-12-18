@@ -1,6 +1,7 @@
 import React from 'react';
-import { Phone, Mail, MessageCircle, Stamp, ArrowUpRight, MapPin } from 'lucide-react';
+import { Phone, Mail, MessageCircle, Stamp, ArrowUpRight, MapPin, Instagram } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../../config/business';
+import { INSTAGRAM_LINK } from '../../config/socialLinks';
 import { buildWhatsAppUrl } from '../../utils/whatsapp';
 import { SectionHeading } from '../common/SectionHeading';
 import { ScrollReveal } from '../common/ScrollReveal';
@@ -137,6 +138,42 @@ export const ContactSection: React.FC = () => {
             </div>
           </ScrollReveal>
         </div>
+
+        {/* Follow Us on Instagram */}
+        {INSTAGRAM_LINK && (
+          <ScrollReveal delay={0.22}>
+            <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-soft sm:flex-row sm:items-center sm:justify-between sm:px-7 sm:py-5">
+              <div className="flex items-center gap-4">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sunset-50 text-sunset-600">
+                  <Instagram className="h-6 w-6" aria-hidden="true" />
+                </div>
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-ocean">
+                    FOLLOW US ON INSTAGRAM
+                  </p>
+                  <h3 className="font-heading text-base font-extrabold text-navy sm:text-lg">
+                    {INSTAGRAM_LINK.handle}
+                  </h3>
+                  <p className="text-xs text-muted sm:text-sm">
+                    Explore travel inspiration, destination updates and enquiry highlights with Buddy Journey Travel.
+                  </p>
+                </div>
+              </div>
+
+              <a
+                href={INSTAGRAM_LINK.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={INSTAGRAM_LINK.label}
+                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-navy px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-sunset-600"
+              >
+                <Instagram className="h-4 w-4" aria-hidden="true" />
+                <span>Follow {INSTAGRAM_LINK.handle}</span>
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </div>
+          </ScrollReveal>
+        )}
 
         {/* Configurable Address Block: hidden unless provided */}
         {BUSINESS_CONFIG.address && (
